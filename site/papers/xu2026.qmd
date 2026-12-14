@@ -7,290 +7,148 @@ subtitle: "Strategies of AAV capsid engineering for targeted delivery to brain, 
 > retina. *Frontiers in Molecular Biosciences* 12:1750807.
 > <https://doi.org/10.3389/fmolb.2025.1750807>. Open access under CC BY 4.0.
 
-::: {.scan-note}
-Read 14/12/26. Everything below is my own reading notes, transcribed from the handwritten pages.
-Where a word in my handwriting could not be read back it is marked [like this]{.unread}.
-:::
-
-## Introduction
-
-AAV → small, non-enveloped parvoviruses, naturally replication-defective; requires helper
-functions for productive infection.
-
-**rAAV (recombinant AAV)**
-
-::: {.mm-branches}
-
-::: {.mm-branch}
-#### rep/cap genes
-
-→ trans
-:::
-
-::: {.mm-branch}
-#### therapeutic cassette
-
-→ promoter, transgene, regulatory elements
-
-↓
-
-inverted terminal repeats (ITRs)
-:::
-
-:::
-
-capsid → determines tropism (?); intracellular trafficking, and immunogenicity
-
-**Clinical-grade rAAV produced by**
-
-- 3× transfection in HEK293 cells using plasmids encoding the vector genome, capsid & helper
-  functions
-- producer cell lines with stably integrated components
-- baculovirus-Sf9 suspension systems
-
-## rAAV methods → gene editing
-
-- gene replacement → programmable nucleases / donor templates, correct in-situ
-- RNAi → silence pathogenic transcripts in liver & CNS
-
-⊖ incomplete target of human **tissue** → immune response, hepatotoxicity, capillary-leak
-syndrome
-
-→ immune response, increased immunogenicity, complement activation + receptor engagement →
-delivery of **AAV without payload**
-
-⊕ for retina, AAV works better
-
-## Capsid engineering
-
-::: {.mindmap}
-
-[capsid engineering]{.mm-hub}
-
-::: {.mm-branches}
-
-::: {.mm-branch}
-#### reduce off-target uptake & immunogenicity
-
-reduce liver tropism (surface-residue modification, peptide insertion)
-:::
-
-::: {.mm-branch}
-#### lower immunogenicity
-
-by altering capsid epitopes + minimize empty particles
-:::
-
-::: {.mm-branch}
-#### increase genome packaging
-
-machine-learning based approaches
-:::
-
-::: {.mm-branch}
-#### possibly
-
-reduce capsid burden
-:::
-
-:::
-
-:::
-
-## Capsid engineering in BBB
-
-::: {.mindmap}
-
-[capsid engineering in BBB]{.mm-hub}
-
-::: {.mm-branches}
-
-::: {.mm-branch}
-#### early BBB-penetrants
-
-PHP.eB (in mice, 2016–2017)
-
-→ dependent on LY6A receptor in mice
-:::
-
-::: {.mm-branch}
-#### screening in marmoset & macaque
-
-→ CAP-Mac
-
-- supported brain-wide gene transfer across several primate species
-- age & species nuance-dependent
-- developmental stages
-:::
-
-::: {.mm-branch}
-#### [CPNS17]{.unread} family
-
-transduced PNS and CNS of marmoset & rhesus after IV dosing (4–25 fold increase over AAV9)
-:::
-
-::: {.mm-branch}
-#### post-entry events
-
-can affect how much transgene is expressed in human cells
-:::
-
-::: {.mm-branch}
-#### start with BBB receptor
-
-↓ build binding into capsid
-
-[ex. TfR1 / CD71]
-
-2024: Bi-hTFR1 transverses human brain EC models
-:::
-
-::: {.mm-branch}
-#### CSF delivery
-
-→ broad brain coverage
-
-→ latest Bi-: [AAV-Ep+]{.unread}, [AAV-DB-3]{.unread}
-:::
-
-:::
-
-:::
-
-**Solution** → find endothelial receptor that mediates capsid transport
-
-- ALPL for cross-species BBB
-- VCAP-102 with direct binding to human ALPL
-- VCAP-102 was reported to outperform AAV9 by 20–400× across multiple brain regions, across all
-  animal species tested
-
-## Retina: fine tuning heparan sulfate binding
-
-- IVT → clinical simplicity
-- ⊖ 2 hurdles: ILM & vitreous gel
-
-::: {.chain}
-- **canonical capsid** → engages with HSPGs with 3 spikes (R585/R588; R484, R487, K532)
-- absorption into vitreous / ILM
-- limits penetration into deeper retinal layers
-:::
-
-::: {.chain}
-- fine tuning these, so less HSPGs interaction, possibly more and deeper absorption into
-  vitreous / ILM
-- ex. AAV2.7m8 → acid insertion within HSPG-binding
-- ⊕ improved performance
-:::
-
-→ HSPGs engagement is still needed for absorption
-
-Reviews of ocular drug delivery highlight suprachoroidal as a platform route for retina-wide gene
-delivery & anti-VEGF suspension. [AAV126]{.unread}: robust transduction. ∴ route & capsid design
-are important.
-
-## Muscle: dose-lowering myotropism with liver / dorsal root ganglion (DRG) detargeting
-
-- biological positive effect is missing (DMD disease)
-- higher dosage needed; fatal failures (Sarepta's AAVrh74)
-- need for in-vivo capsid selection
-
-Combining strong myotropism together with explicit liver and DRG detargeting represents the most
-direct route to widening the therapeutic index for systemic muscle gene therapy.
+| Field | |
+|---|---|
+| **Year** | Published 6 January 2026. Read 14 December 2026 |
+| **Models** | **A review** of capsid-engineering work in mice, marmoset, rhesus macaque, and human cell models. The cross-species gap is its subject, not an aside |
+| **Brain region** | **The barrier itself**, as a tissue to be crossed. Where regions appear they are measures of coverage, "across multiple brain regions" |
+| **Measures** | **Delivery and expression**: transduction efficiency, biodistribution, receptor binding, and immunogenicity |
+| **Method** | Review of three engineering approaches — directed evolution, rational design, and machine learning — for brain, muscle and retina |
+| **Cross-species stats** | **None of its own.** Fold-change comparisons between species are quoted from the primary studies |
+
+: {tbl-colwidths="[22,78]"}
+
+## My reading
+
+An AAV is a small, non-enveloped parvovirus, naturally replication-defective, and it needs helper
+functions to infect productively. In a recombinant AAV the *rep* and *cap* genes are supplied in
+trans, and what the vector carries instead is the **therapeutic cassette** — promoter, transgene
+and regulatory elements — flanked by the **inverted terminal repeats**. Clinical-grade rAAV is
+produced by triple transfection in HEK293 cells, by producer cell lines with stably integrated
+components, or by baculovirus-Sf9 suspension systems.
+
+The capsid is the part this paper is about, because the capsid determines tropism, intracellular
+trafficking, and immunogenicity. Those three properties decide where the vector goes, whether it
+delivers its cargo once it arrives, and what the immune system does about it.
+
+**What rAAV is used for.** Gene replacement, gene editing with programmable nucleases and donor
+templates to correct in situ, and RNAi to silence pathogenic transcripts in liver and CNS.
+
+**Why engineering is needed at all.** Clinically used capsids target human tissue incompletely,
+and the gap is filled with dose. That brings immune responses, hepatotoxicity and capillary-leak
+syndrome. There is a subtler cost too: receptor engagement without productive delivery means
+capsid arriving **without its payload**, which raises immunogenicity and complement activation
+while achieving nothing therapeutically. The retina is the exception where AAV already works
+well.
+
+So capsid engineering has four aims: reduce off-target uptake, mainly liver tropism, through
+surface-residue modification and peptide insertion; lower immunogenicity by altering capsid
+epitopes and minimising empty particles; increase genome packaging; and, through all of these,
+reduce the capsid burden a patient receives.
+
+## Capsid engineering for the barrier
+
+The history here is a cautionary one about species.
+
+**PHP.eB** was the early BBB-penetrant, in mice, in 2016–2017 — and its crossing depends on the
+**LY6A receptor, which mice have and humans do not**. That is why the next generation was
+screened in primates instead: **CAP-Mac**, found by screening in marmoset and macaque, supported
+brain-wide gene transfer across several primate species, though its performance depends on
+species and on developmental stage. A related family transduced both the PNS and the CNS of
+marmoset and rhesus after intravenous dosing, with a 4- to 25-fold increase over AAV9.
+
+**The fix is to anchor the design to a receptor that humans actually have.** Start from a BBB
+receptor, then build binding to it into the capsid. Transferrin receptor 1 (TfR1, CD71) is the
+worked example, and a 2024 vector, Bi-hTFR1, crosses human brain endothelial cell models. The
+other candidate is **ALPL**, alkaline phosphatase, which works across species: **VCAP-102** binds
+human ALPL directly, and was reported to outperform AAV9 by **20–400×** across multiple brain
+regions, in every animal species tested.
+
+Two caveats I noted. Post-entry events — what happens after the vector is inside — affect how
+much transgene is actually expressed in human cells, so crossing is necessary but not sufficient.
+And CSF delivery remains an alternative for broad brain coverage, with newer bi-functional
+capsids designed for it.
 
 ::: {.scan-note}
-**But why is a high dosage needed for muscle gene therapy?!**
+Two capsid names in the CSF line of my notes could not be read back from my handwriting and are
+left out rather than guessed, as is one of the primate-family names.
 :::
 
-## How to engineer capsids
+## Retina, and muscle
 
-Directed evolution, rational design, AI. Redrawn from the mind map on the notebook page.
+**Retina: fine-tuning heparan sulfate binding.** Intravitreal injection is clinically simple,
+which is its appeal, but it faces two hurdles — the inner limiting membrane and the vitreous gel.
 
-::: {.mindmap}
-
-[How to engineer capsids]{.mm-hub}
-
-::: {.mm-branches}
-
-::: {.mm-branch}
-#### ML
-
-- measure sequences from capsid library
-- propose de novo sequences
-- e.g. Fit4Function
-
-⊖ assay bias, domain shift
-
-best results with species-appropriate data → manufacturing readouts → prospective validations
+::: {.chain}
+- the **canonical capsid** engages heparan sulfate proteoglycans through three spikes (R585/R588, R484, R487, K532)
+- it is **absorbed into the vitreous and the ILM**
+- which **limits penetration into the deeper retinal layers**
 :::
 
-::: {.mm-branch}
-#### directed evolution
+Tuning those residues so that HSPG interaction is weaker allows more, and deeper, absorption past
+the ILM: **AAV2.7m8**, with an acid insertion within the HSPG-binding region, performs better for
+this reason. But the engagement cannot simply be removed, because some HSPG binding is still
+needed for absorption in the first place. Reviews of ocular drug delivery also highlight the
+**suprachoroidal** route as a platform for retina-wide gene delivery and anti-VEGF suspension —
+so route and capsid design have to be chosen together.
 
-- optimizes against real biological barriers
-- building large capsid libraries → select in-vivo under relevant organ / route / species
-  pressure
-- read winners through deep sequencing
-- uncovers non-intuitive approaches, e.g. AAV2.7m8 for IVT, VCAP-102 through Trace platform
+**Muscle: lowering the dose through myotropism.** In muscle the biological effect is missing in
+the diseases that need it most, Duchenne among them, and the answer so far has been more vector.
+That has had fatal failures, Sarepta's AAVrh74 being the one named. What is needed is in-vivo
+capsid selection: combining strong myotropism with explicit liver **and** dorsal root ganglion
+detargeting is, as the paper puts it, the most direct route to widening the therapeutic index
+for systemic muscle gene therapy.
 
-⊖ manufacturing & immunological constraints; assay cost, selection bias (dominantly the first
-steps)
+::: {.scan-note}
+**In the margin:** *but why is a high dosage needed for muscle gene therapy?!*
 :::
 
-::: {.mm-branch}
-#### rational design
+## How capsids are engineered
 
-- e.g. [A587]{.unread} Y → F in AAV2
-- structural biophysics
-- relies in receptor-interacting loops or post-entry determinants
-- can be done after directed evolution
+Three approaches, each with a blind spot, and in practice they are combined.
 
-⊕ multi-trait polishing; create receptor-targeted capsids (e.g. TfR1)
-:::
+| Approach | What it does well | Where it fails |
+|---|---|---|
+| **Directed evolution** | Builds large capsid libraries, selects in vivo under the relevant organ, route and species pressure, and reads the winners by deep sequencing. It optimises against real biological barriers, and it uncovers non-intuitive solutions — AAV2.7m8 for intravitreal delivery, VCAP-102 through the Trace platform | Manufacturing and immunological constraints are not part of the selection; assay cost is high, and selection bias dominates the first rounds |
+| **Rational design** | Starts from structural biophysics and known receptor-interacting loops or post-entry determinants, and creates receptor-targeted capsids such as the TfR1 binders. Good for multi-trait polishing, and it can be applied after directed evolution | Limited to mechanisms already understood |
+| **Machine learning** | Measures sequences from a capsid library and proposes de novo ones, e.g. Fit4Function, prioritising variants that satisfy several traits at once, which shortens the path to a clinically relevant candidate | Assay bias and domain shift. It works best with species-appropriate data, manufacturing readouts, and prospective validation |
 
-:::
+: {tbl-colwidths="[20,47,33]"}
 
-:::
+**Immunomodulation** runs alongside all three: detargeting to avoid the tissues that cause
+trouble, and engineered IgG-cleaving enzymes to enable re-dosing in the presence of neutralizing
+antibodies.
 
-**Capsid engineering workflow**
+## Discussion, and what regulators ask for
 
-- rational design: testable mechanism down to receptor usage, surface loop modifications,
-  physicochemical properties & manufacturing constraints
-- directed evolution → large-scale sequence diversification & in-vivo selection under species-
-  and route-appropriate conditions, generally empirical evidence of tropism, potency &
-  detargeting
-- ML → prioritize variants that satisfy multiple traits → accelerate development of clinically
-  relevant candidates
+The discussion comes back to dose. High amounts of empty capsids mean the particle dose (vp/kg)
+far exceeds the genome dose (vg/kg) that does the therapeutic work, and natural serotypes carry a
+hepatotoxicity risk at those levels. The aim is to reduce capsid burden, detarget the liver,
+improve packaging fidelity, and sharpen tissue specificity.
 
-**Immunomodulation** — detargeting — enabling re-dosing | neutralizing antibodies → engineered
-[IgM]{.unread} cleaving enzymes
+For a novel capsid, the evidence regulators expect is quantitative biodistribution in rodents and
+non-human primates, a mechanistic justification for the receptor-targeting strategy — binding
+affinity, cross-reactivity, saturability — manufacturing data including the empty-to-full ratio,
+and a justification of the dose selected.
 
-## Discussion
+**Future directions.** CNS programmes are expected to favour human-anchored mechanisms over
+mouse-derived ones; capsid optimization becomes multi-layered rather than single-trait; dose
+remains the most important parameter; and patient access and durability matter as much as
+efficacy. The targets named are receptor-defined BBB shuttles that would make systemic neurology
+gene therapy viable, office-based intravitreal or suprachoroidal ocular gene therapy, and
+muscle-predominant, liver-detargeted capsids for neuromuscular and cardiomyopathic disease.
 
-- high amounts of empty capsids → ↑↑ vp/kg over vg/kg
-- pathways!
-- natural serotypes → hepatotoxicity risk
+## How it relates to this project
 
-→ reducing of capsid burden vp/kg, detarget liver, enhance packaging fidelity, improve tissue
-specificity
+1. **PHP.eB is this project's own argument, from the other direction.** A vector that crosses the
+   mouse barrier through a receptor humans do not have is a translational failure traced to one
+   gene — the same shape as the *Slco1c1* story in [Song 2020](song2020.qmd), where a transporter
+   present in mouse and absent in human breaks a disease model. Species differences at the
+   barrier are not a theoretical concern; they decide whether a therapy works.
 
-## Regulations (selected ones)
-
-- quantitative biodistribution of novel capsids in rodents & NHPs
-- mechanistic justification for receptor-targeting strategy (binding affinity, cross-reactivity,
-  saturability)
-- manufacturing data (spec. empty–full ratio)
-- justify dose selection
-
-## Future directions
-
-- future CNS programs are expected to favour human-anchored mechanisms
-- multi-layered capsid optimization
-- dosation as most important parameter
-- patient access & durability
-- receptor-defined BBB shuttles making systematic neurology gene therapy viable
-- office-based intravitreal or suprachoroidal ocular gene therapy
-- muscle pre-dominant, liver detargeted capsids that unlock safe systematic treatment for
-  neuromuscular and cardiomyopathic diseases
+2. **It names the receptors a conservation analysis would want to check.** TfR1 and ALPL are the
+   two the field is anchoring to, and how conserved they are between human, macaque and mouse is
+   exactly the kind of question this project's pipeline is built to answer.
 
 ## Annotated scan
 

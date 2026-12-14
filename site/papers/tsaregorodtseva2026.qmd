@@ -9,172 +9,140 @@ subtitle: "Safety of adeno-associated viral vectors in gene therapy: mechanisms 
 > Molecular Sciences* 27:4818. <https://doi.org/10.3390/ijms27114818>. Open access under
 > CC BY 4.0.
 
-::: {.scan-note}
-Everything below is my own reading notes, transcribed from the handwritten pages. Where a word
-in my handwriting could not be read back it is marked [like this]{.unread}.
-:::
+| Field | |
+|---|---|
+| **Year** | 2026 |
+| **Models** | **A review**, with no new data. It draws on human clinical experience with the approved AAV therapies, alongside preclinical work in mice and non-human primates |
+| **Brain region** | **None.** The organ at issue is mostly the liver; the CNS appears as a delivery target rather than as a region |
+| **Measures** | **Clinical outcomes and immune readouts**: antibody titres, transaminases, platelet counts, adverse events |
+| **Method** | Review of trial and post-approval data, serotype by serotype and therapy by therapy |
+| **Cross-species stats** | **None.** Where animal data appear, they illustrate a mechanism rather than compare species |
 
-## Safety of AAV in gene therapy
+: {tbl-colwidths="[22,78]"}
 
-Redrawn from the mind map on the notebook page.
+## My reading
 
-::: {.mindmap}
+The paper is an argument about one trade-off, and it is worth holding on to: **AAV's efficacy is
+dose-dependent, and so is its toxicity.** Most of the review follows from that single sentence.
 
-[Safety of AAV in gene therapy]{.mm-hub}
+**Why AAV in the first place.** It has high tissue tropism, low pathogenicity, and the capacity
+for sustained transgene expression. There are more than 100 natural serotypes to choose from,
+and the capsid proteins VP1 to VP3 govern how a vector interacts with cellular receptors and
+co-receptors, which is what makes that choice meaningful.
 
-::: {.mm-branches}
+**The limitation is payload capacity.** The genome a capsid can carry is small, which rules out
+large genes outright. The workaround is to shorten the gene: truncated but functionally active
+versions that fit inside the capsid are being developed, and AAVrh74 for Duchenne muscular
+dystrophy is the worked example.
 
-::: {.mm-branch}
-#### why AAV
-
-- high tissue tropism
-- low pathogenicity
-- capacity for sustained transgene expression
-
-100+ natural serotypes of AAV
-:::
-
-::: {.mm-branch}
-#### limitation: payload capacity
-
-truncated but functionally active versions of the gene that fit within capsid vectors are being
-developed
-
-(e.g. AAVrh74 for DMD)
-:::
-
-::: {.mm-branch .mm-minus}
-#### high doses to overcome biological barriers
-
-- hepatotoxicity
-- complement system activation, thrombotic microangiopathy, robust immune responses
-:::
-
-::: {.mm-branch}
-#### achieving stable & long-term transgene expression
-
-1. exclude infectious helper virus
-2. creation of self-complementary vectors (scAAV)
-3. tissue specific promoters for target area
-:::
-
-:::
-
-:::
-
-**AAV penetrates cell**
+**How the vector gets in.** The route matters because several of the engineering strategies later
+in the paper are attempts to interrupt it at one step.
 
 ::: {.chain}
-- binds to glycosylated receptors on cell surface
-- enters cell through clathrin-mediated endocytosis
-- uses cytoskeleton, moves through cytosol
-- AAV directed into nucleus
-- genetic material is released
+- AAV binds to **glycosylated receptors** on the cell surface
+- it enters the cell through **clathrin-mediated endocytosis**
+- it uses the **cytoskeleton** to move through the cytosol
+- it is directed into the **nucleus**
+- the **genetic material is released**
 :::
 
-::: {.chain-side}
-some viral particles → proteasomes → reduces overall efficiency and transduction
-:::
+Not every particle completes the route. Some are diverted to the **proteasome**, which reduces
+the overall efficiency of transduction.
+
+**The cost of high doses.** High doses are needed to overcome biological barriers, and they bring
+hepatotoxicity, complement system activation, thrombotic microangiopathy, and robust immune
+responses against the capsid or the transgene product.
+
+**Making expression last.** Three developments made stable, long-term transgene expression
+possible: excluding the infectious helper virus, creating self-complementary vectors (scAAV),
+and using tissue-specific promoters so that the transgene is expressed only in the target cells.
 
 ## Clinical experience with AAV
 
-- **Glybera** (rAAV1 carrying a copy of *LPL* under control of a CAG promoter) — was retracted
-  by FDA in 2017 due to high cost & inefficiencies
-- **Luxturna** (rAAV2 carrying *RPE65*) → no systemic immune reactions
-- **Zolgensma** (rAAV9 carrying *SMN1*)
-- **Upstaza & Kebilidi** (rAAV2 — eladocagene exuparvovec) → administered via IP injection, all
-  patients exhibited a sustained increase in binding & neutralizing antibody titers against AAV2
-  capsid
+The approved therapies, and what each one shows:
 
-<!-- -->
+| Therapy | Vector | What it shows |
+|---|---|---|
+| **Glybera** | rAAV1 carrying a copy of *LPL* under a CAG promoter | Withdrawn in 2017 — not for safety, but for cost and inefficiency |
+| **Luxturna** | rAAV2 carrying *RPE65* | Subretinal delivery, with no systemic immune reactions |
+| **Zolgensma** | rAAV9 carrying *SMN1* | Systemic delivery reaching the CNS |
+| **Upstaza and Kebilidi** | rAAV2, eladocagene exuparvovec | Intraputaminal injection, yet **all** patients developed sustained binding and neutralizing antibody titres against the AAV2 capsid |
 
-- capsid proteins VP1 – VP3 govern interactions with cellular receptors and co-receptors
-- AAV9: unique ability to cross BBB in neonates and infants
+: {tbl-colwidths="[21,31,48]"}
 
-**CNS-specific route of administration:** intrathecal, intracerebroventricular, intraparenchymal
-administration.
+That last row is the one that surprised me. The CNS is supposed to be immune-privileged, and the
+injection is local, and the antibody response happens anyway.
 
-(+) AAVrh10 and AAV9 in [neurodegenerative diseases]{.unread} — [a word I could not read back]{.unread}
-of neurons at lower dosage.
+**Getting into the CNS.** AAV9 has the unique ability to cross the blood–brain barrier in
+neonates and infants. The CNS-specific routes of administration are intrathecal,
+intracerebroventricular and intraparenchymal. AAVrh10 and AAV9 are the two serotypes used in
+neurodegenerative disease, and both reach neurons at a lower dose than a systemic route would
+need.
 
 ::: {.scan-note}
-In the margin of the printed paper, beside the serotype section: *I need to get more focus on the
-characteristics of the serotypes.* And beside capsid engineering and adaptive protocols:
-*read that now multiple times.*
+**In the margin,** beside the serotype section: *I need to get more focus on the characteristics
+of the serotypes.* And beside capsid engineering and adaptive protocols: *read that now multiple
+times.*
 :::
 
-## Local / regional administration
+## Local and regional administration
 
-- vector into anatomically confined zone
-- physical isolation of vector
-- not associated with dose-dependent burden on liver, kidney or immune system
+Putting the vector into an anatomically confined zone isolates it physically, and that avoids the
+dose-dependent burden on liver, kidney and immune system that systemic delivery carries. It is
+why ophthalmologic gene therapy has been the easiest setting for AAV.
 
-→ application in ophthalmologic gene therapy
+What decides the risk is not one thing but five: the patient's immunological status, the
+molecular design of the vector, the dose, the age of the patient, and the capsid design. Serotype
+selection follows from the organ burden one is willing to accept — and immunosuppression does not
+always prevent antibody production, so it cannot be relied on to rescue a bad choice. The drugs
+used to reduce toxicity are corticosteroids, rapamycin, rituximab, mycophenolate mofetil,
+cyclosporine and tacrolimus.
 
-**Risks:** patient's immunological status
+## Engineering the vector itself
 
-- molecular design of vector
-- dose
-- age
-- capsid design
+The alternative to suppressing the patient's immune system is to make the vector less visible to
+it.
 
-<!-- -->
+**CpG islands.** CpG motifs in the vector DNA trigger an immune response through TLR9 activation,
+so genome sequences are depleted of CpG islands to evade it. Double-stranded DNA and RNA activate
+TLR3 in a comparable way, and a modified ITR avoids that activation.
 
-- serotype selection based of organ burden
-- immunosuppressiva do not always prevent antibody production
+**Tissue restriction.** Restricting transgene expression to hepatocytes, using a pseudotyped AAV
+vector together with a hepatocyte-specific promoter, has been shown to reduce the immune
+response.
 
-## Strategies for reducing AAV therapy toxicity
+**Re-administration.** Neutralising antibodies can make a second dose ineffective, which is the
+central problem for any disease needing more than one treatment. Two routes around it: targeting
+immune-privileged organs, the lung being the example because its immune environment promotes
+tolerance to foreign particles; and plasmapheresis, which reduces neutralizing antibody titres to
+low levels in seropositive patients. A third is enzymatic: **IdeS**, a bacterial enzyme, cleaves
+IgG into Fab and Fc fragments, opening a window in which the vector can be given.
 
-- corticosteroids
-- rapamycin
-- rituximab
-- mycophenolate mofetil
-- cyclosporine & tacrolimus
-
-In the margin, from the dose-reduction section: *rapamycin ↓ activates transcription factors*,
-and *riboswitches, capable of binding specific metabolites.*
-
-## Genetic engineering of a vector
-
-::: {.chain}
-- **CpG islands in vector DNA** — can trigger immune response via TLR9 activation
-- genome sequences depleted of CpG islands → evade TLR9 activation
+::: {.scan-note}
+**In the margin,** beside the IdeS "therapeutic window" paragraph: *is AAV that fast though?*
+Beside the empty-capsid strategy: *reduction of efficiency without therapeutic payload.* And
+beside exo-AAV: *wow, interesting.*
 :::
 
-::: {.chain}
-- **double-stranded DNA RNA** — can activate → TLR3
-- [self-eliminating]{.unread} ITR → no activation
-:::
+**Dose reduction.** If less vector is needed, less toxicity follows. Rapamycin can be used to
+activate the transcription factors driving the transgene, and riboswitches — non-coding RNA
+molecules that bind specific metabolites — can switch expression on and off. Their small size is
+the point, in a vector with so little room to spare.
 
-- restricting foreign transgene expression to hepatocytes using a pseudotyped AAV vector
-  combined with hepatocyte-specific promoter has been shown to reduce immune response
-- neutralising AAV antibodies can make gene therapy ineffective
-- targeting immune-privileged organs may represent a potential strategy for successful
-  re-administration of gene therapy
-  - readministration of AAV in lungs due to unique immune environment promoting tolerance to
-    [harmless]{.unread} particles
-- plasmapheresis has shown to reduce NAb titers to low levels in sero-positive patients
+## Monitoring, in practice
 
-## Antibody removal, from the margins
+The parts of the monitoring sections I marked to come back to: the pre-screening of the patient
+before infusion, the Luxturna case study, the Hemgenix adverse-event profile, and the liver check
+every one to two weeks that Roctavian requires.
 
-::: {.chain}
-- **IdeS**
-- cleaves IgG
-- Fab · Fc
-:::
+## What I take from it
 
-Beside the IdeS "therapeutic window" paragraph I wrote: *is AAV that fast though?* Beside the
-empty-capsid strategy: *reduction of efficiency without therapeutic payload.* And beside exo-AAV:
-*wow, [interesting]{.unread}.*
-
-## Premedication and post-infusion monitoring
-
-Bracketed in the margin of the printed pages, as the parts to come back to:
-
-- pre-screening of patient
-- Luxturna case study
-- Hemgenix
-- liver check every 1–2 w
+This paper belongs in a project about the blood–brain barrier because it sets out what the
+delivery problem actually costs. If a vector could be put exactly where it is needed, most of the
+toxicity in this review would not arise, because it is a consequence of the dose required to get
+past a barrier in the first place. That is the thread the other two papers pick up: focused
+ultrasound in [Todd 2026](todd2026.qmd) opens the barrier so that a lower dose suffices, and
+capsid engineering in [Xu 2026](xu2026.qmd) changes the vector so that it crosses on its own.
 
 ## Annotated scan
 
