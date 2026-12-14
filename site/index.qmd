@@ -14,6 +14,17 @@ can cross it.
 
 :::
 
+```{=html}
+<a class="focus-switch" href="aav-bbb.html">
+  <span class="fs-kicker">New focus · December 2026</span>
+  <span class="fs-title">AAVs and the blood–brain barrier</span>
+  <span class="fs-sub">The reading has moved to how a gene therapy is delivered across the
+  barrier: AAV vector safety, the routes into the CNS, and the capsid engineering that decides
+  where a vector ends up.</span>
+  <span class="fs-go">Read the AAV literature →</span>
+</a>
+```
+
 ## What's in this project
 
 ::: {.hub-grid}

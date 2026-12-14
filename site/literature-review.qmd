@@ -5,6 +5,16 @@ resources:
   - paper-map.js
 ---
 
+```{=html}
+<a class="focus-switch" href="aav-bbb.html">
+  <span class="fs-kicker">New focus · December 2026</span>
+  <span class="fs-title">AAVs and the blood–brain barrier</span>
+  <span class="fs-sub">The newest reading is on AAV vectors: their safety, the routes used to
+  get them into the CNS, and capsid engineering. It has a page of its own.</span>
+  <span class="fs-go">Read the AAV literature →</span>
+</a>
+```
+
 Papers are read against six fields, in the order below, so entries stay comparable. Each
 paper has its own page — the card links through. Terms are collected in the
 [Methods Glossary](glossary.qmd); the papers the pipeline itself is built on are cited on

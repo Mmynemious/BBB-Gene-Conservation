@@ -19,6 +19,8 @@ website:
         text: "Overview"
       - href: literature-review.qmd
         text: "Literature"
+      - href: aav-bbb.qmd
+        text: "AAVs + BBB"
       - href: glossary.qmd
         text: "Glossary"
       - href: resources.qmd

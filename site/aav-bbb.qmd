@@ -1,0 +1,74 @@
+---
+title: "AAVs and the Blood–Brain Barrier"
+subtitle: "New focus. Reading notes on adeno-associated viral vectors, how they are made to cross the barrier, and what that costs in safety."
+---
+
+::: {.hub-summary}
+
+The project's reading has switched focus: from how conserved the barrier's genes are between
+species, to how a gene therapy is actually delivered across the barrier. The papers here are
+about **AAV vectors** — their safety, the routes used to get them into the CNS, and the capsid
+engineering that decides where they end up.
+
+The notes on this page are transcribed from my handwritten pages, as written. Each paper has its
+own entry, with the mind maps and arrow diagrams redrawn, and the annotated scans at the bottom.
+Words I could not read back in my own handwriting are marked rather than guessed.
+
+:::
+
+## Papers
+
+::: {.paper-list}
+
+::: {.paper-card}
+### [Tsaregorodtseva et al. 2026](papers/tsaregorodtseva2026.qmd)
+
+::: {.paper-meta}
+[2026]{.pm} [Review]{.pm} [AAV safety]{.pm} [Clinical data]{.pm}
+:::
+
+Why AAV at all — high tissue tropism, low pathogenicity, sustained transgene expression — and
+what the high doses needed to overcome biological barriers cost: hepatotoxicity, complement
+activation, thrombotic microangiopathy. The approved therapies one by one, the CNS-specific
+routes of administration, and the engineering done to a vector to keep the immune system from
+seeing it.
+
+[Read the entry →](papers/tsaregorodtseva2026.qmd)
+:::
+
+::: {.paper-card}
+### [Todd et al. 2026](papers/todd2026.qmd)
+
+::: {.paper-meta}
+[2026]{.pm} [Review, 72 trials]{.pm} [CNS delivery]{.pm} [Focused ultrasound]{.pm}
+:::
+
+Three factors decide a CNS delivery: vector dose, delivery efficacy, and volume of brain tissue
+covered. Direct injection, CSF routes and intravenous each win one and lose the others. Focused
+ultrasound opens the barrier non-invasively at a user-defined target — safe and repeatable in
+30+ clinical trials, but no trial has yet tried it for AAVs.
+
+[Read the entry →](papers/todd2026.qmd)
+:::
+
+::: {.paper-card}
+### [Xu 2026](papers/xu2026.qmd)
+
+::: {.paper-meta}
+[2026]{.pm} [Review]{.pm} [Capsid engineering]{.pm} [Brain · muscle · retina]{.pm}
+:::
+
+How capsids are engineered to go where they are wanted: directed evolution, rational design and
+machine learning, each with its own blind spot. For the barrier, the move is from mouse-only
+penetrants like PHP.eB to receptor-anchored designs — TfR1, and ALPL for cross-species BBB, with
+VCAP-102 reported to outperform AAV9 by 20–400×.
+
+[Read the entry →](papers/xu2026.qmd)
+:::
+
+:::
+
+## Where this joins the rest of the project
+
+The earlier reading is still on the [Literature Review](literature-review.qmd) page, and the
+terms used across both are in the [Methods Glossary](glossary.qmd).

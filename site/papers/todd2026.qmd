@@ -1,0 +1,265 @@
+---
+title: "Todd et al. 2026"
+subtitle: "Focused ultrasound-mediated AAV gene therapy: unlocking a new space in the CNS delivery landscape"
+---
+
+> Todd N, Owusu-Yaw B, Hines E, Li Z, McDannold N, Richardson RM, Maguire CA, Bei F (2026).
+> Focused ultrasound-mediated AAV gene therapy: Unlocking a new space in the CNS delivery
+> landscape. *Molecular Therapy* 35(1), in press.
+> <https://doi.org/10.1016/j.ymthe.2026.10.033>.
+
+::: {.scan-note}
+Everything below is my own reading notes, transcribed from the handwritten pages. Where a word
+in my handwriting could not be read back it is marked [like this]{.unread}.
+:::
+
+## The paper in one line
+
+- AAVs as most advanced in-vivo platform for clinical use
+- 3 factors: vector dose, resulting delivery efficacy, volume of brain tissue covered
+- focused ultrasound mediated blood brain barrier opening (FUS-BBBO) within CNS delivery
+  landscape
+
+::: {.mindmap}
+
+[FUS]{.mm-hub}
+
+::: {.mm-branches}
+
+::: {.mm-branch .mm-plus}
+#### locally increases BBB permeability
+
+at user-defined target
+:::
+
+::: {.mm-branch .mm-plus}
+#### AAV entry
+
+at high local concentration
+:::
+
+::: {.mm-branch .mm-plus}
+#### limits transduction
+
+at off-targets
+:::
+
+:::
+
+:::
+
+Only 2 AAV therapies are approved for CNS → Zolgensma (SMA) & Kebilidi (AADC).
+
+## Current landscape of AAV delivery to the brain
+
+This review took collected data from 72 trials.
+
+- all trials in the intravenous used naturally occurring AAV, wide range of neurological
+  diseases
+- different routes of administration + disease target: direct IP · CSF, IT · high dose-delivery
+
+**vector-dose.** For AAVs there are up to 5 orders of magnitude differences in dosages →
+extraordinary challenge to children (even with body weight: magnitude of order 7!)
+
+**doses.**
+
+- naturally occurring AAV: hepatotoxicity, neurotoxicity @ high dose → or death
+- on-target-toxicity (Capsida biotherapeutic's CAP-003 for *STXBP1* developmental & epileptic
+  encephalopathy) → patient died of cerebral edema
+
+## Delivery to CNS & BBB barrier
+
+To conquer BBB, following ideas are pursued.
+
+::: {.mm-branches}
+
+::: {.mm-branch}
+#### direct IP injection
+
+highest local delivery efficiency, most reliable transduction of deep brain nuclei
+
+- ⊖ invasive
+- ⊖ limited volume of tissue targeted
+- ⊖ surgical trajectories
+:::
+
+::: {.mm-branch}
+#### CSF & IT routes
+
+→ less invasive
+
+- CSF does not naturally penetrate parenchyma
+- low transduction efficiencies in brain nuclei
+:::
+
+::: {.mm-branch}
+#### intravenous
+
+whole brain coverage
+
+- ⊖ high vector dose
+- ⊖ can cause disruptions in global BBB & brain transgene expression
+:::
+
+:::
+
+### Focused ultrasound (FUS)
+
+non-invasive, spatially targeted & transient increase in BBB permeability
+
+- low-intensity FUS temporarily widens tight junctions in BBB
+- safe & repeatable in 30+ clinical trials
+- no clinical trial has yet tried FUS for AAVs
+- need for clinically feasible FUS
+- capsid engineering specifically for FUS
+
+## Volume coverage
+
+**Where does AAV reach brain & how much?**
+
+- targets needed: thalamus, basal ganglia, substantia nigra
+- how they can be reached effectively is a defining factor for IP & FUS
+- restricting delivery to anatomically relevant targets → lower immune response & transgene
+  expression disruption
+
+**For BBB:** volumes based on MRI measurements of gadolinium enhancement are used when reported.
+Gadolinium has similar spatial distribution as AAV → good estimator for BBB opening and resulting
+distribution of AAV extravasation.
+
+Ex. uniQure's phase I/II delivery of *HTT*-lowering AMT-130 therapy to Huntington's disease by
+MRI-guided convection-enhanced infusion into caudate & putamen, in which the high-dose cohort
+(n = 12 at 36 months) showed a ~75% slowing of disease progression on cUHDRS.
+
+::: {.scan-note}
+**Small brain volumes targeted are enough to slow disease!**
+:::
+
+### Costs / QCs
+
+AAV production $$$ — laborious — purification.
+
+→ $2,000 for 1 × 10^13^ vg of vector → for 100 kg patient: 1,000 × $2,000 = 2 mio.
+
+## Delivery efficacy
+
+::: {.mindmap}
+
+[delivery efficacy]{.mm-hub}
+
+::: {.mm-branches}
+
+::: {.mm-branch}
+#### intravenous
+
+natural occurring AAV serotypes & engineered ones
+
+- iv AAV: lowest efficacy at 1–10% neuronal transduction
+- with engineered AAV in i.v.: 50% in deep structures & 90% in cortical structures
+:::
+
+::: {.mm-branch}
+#### IP
+
+achieves high efficacy at low dosage
+:::
+
+::: {.mm-branch}
+#### what the numbers rest on
+
+- mainly based on animals or rare biopsy & post-mortem analysis
+- not a lot of data for FUS on AAV in humans
+- efficacy based on neuronal transduction (for this paper at least)
+:::
+
+:::
+
+:::
+
+**Clinical FUS-BBBO:** enhance delivery of antibodies such as aducanumab in Alzheimer's disease
+patients. FUS volume reported: 40 cc.
+
+**AAV-FUS in non-human primates:** iv PHP.eB → striatum; high efficiency of AAV9 into cerebellum.
+
+## FUS in existing landscape
+
+3 benchmarks:
+
+::: {.mm-branches}
+
+::: {.mm-branch}
+#### vector dose 1 × 10^13^ vg/kg
+
+→ dosage without a lot of side effects + low manufacturing cost (1 order below Zolgensma)
+:::
+
+::: {.mm-branch}
+#### treatment volume 20 cc of targeted brain tissue
+
+→ well beyond IP injection (+ limits exposure to unaffected brain regions)
+:::
+
+::: {.mm-branch}
+#### neuronal transduction efficiency of 50%
+
+→ therapeutic effect for a lot of neurological diseases (e.g. 50% *MSH3* knockdown in ~50% of
+vulnerable neurons would delay motor onset in Huntington's disease by 5+ years across a broad
+patient population)
+:::
+
+:::
+
+## FUS treatment protocols
+
+::: {.chain}
+- short burst ultrasonic pressure wave
+- microbubbles circulating in vasculature
+- cavitate & exert mechanical forces on vessel walls
+:::
+
+- passive diffusion (bloodstream → parenchyma)
+- FUS might increase presence of cellular vesicles
+
+**Typical parameters with FUS**
+
+- ~500 kHz ultrasound frequency
+- ~0.3 MPa ultrasound pressure
+- ~10 µL/kg microbubble dose
+- ~10 ms ultrasound burst repeated at 1 Hz for 120 s
+
+→ proof BBB has opened up: gadolinium-based contrast under MRI; open for several hours (closed
+after 24 h post-treatment).
+
+- size of vector topic of investigation (in general parameter optimization with various vector
+  sizes) → high FUS → vascular injuries
+- scaling of FUS-BBBO → exploiting capabilities of phased arrays → ~20 cc within feasible
+  clinical time
+
+## FUS optimized AAV vectors for improved efficacy
+
+- AAV vector exploiting unique physiology of BBB → AAV.CPP16 achieved 70–90% delivery efficiency
+  at doses of 2e12 – 2e13 vg/kg (in mouse)
+- greatest opportunity for FUS-mediated AAV: targeted gene delivery to discrete but clinically
+  important brain regions
+
+## Annotated scan
+
+::: {.scan-note}
+The printed first page and my handwritten note pages, scanned back in.
+:::
+
+```{=html}
+<div class="scan-gallery">
+  <figure><img src="scans/todd2026/p-01.jpg" alt="Annotated first page" loading="lazy"><figcaption>Page 1</figcaption></figure>
+  <figure><img src="scans/todd2026/p-02.jpg" alt="Handwritten notes, current landscape" loading="lazy"><figcaption>Notes 1</figcaption></figure>
+  <figure><img src="scans/todd2026/p-03.jpg" alt="Handwritten notes, delivery to CNS" loading="lazy"><figcaption>Notes 2</figcaption></figure>
+  <figure><img src="scans/todd2026/p-04.jpg" alt="Handwritten notes, volume coverage" loading="lazy"><figcaption>Notes 3</figcaption></figure>
+  <figure><img src="scans/todd2026/p-05.jpg" alt="Handwritten notes, delivery efficacy" loading="lazy"><figcaption>Notes 4</figcaption></figure>
+  <figure><img src="scans/todd2026/p-06.jpg" alt="Handwritten notes, FUS benchmarks and protocols" loading="lazy"><figcaption>Notes 5</figcaption></figure>
+  <figure><img src="scans/todd2026/p-07.jpg" alt="Handwritten notes, FUS optimized vectors" loading="lazy"><figcaption>Notes 6</figcaption></figure>
+</div>
+```
+
+::: {.scan-note}
+Page reproduced from Todd et al. 2026, *Molecular Therapy*, in press. Handwriting and
+highlighting are mine. [Original paper](https://doi.org/10.1016/j.ymthe.2026.10.033).
+:::

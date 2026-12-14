@@ -1,0 +1,209 @@
+---
+title: "Tsaregorodtseva et al. 2026"
+subtitle: "Safety of adeno-associated viral vectors in gene therapy: mechanisms of toxicity, clinical risks, and strategies for their minimization"
+---
+
+> Tsaregorodtseva TS, Radyukhina MA, Ayupova AI, Solovyeva VV, Sufianov AA, Sufianova GZ,
+> Rizvanov AA (2026). Safety of Adeno-Associated Viral Vectors in Gene Therapy: Mechanisms of
+> Toxicity, Clinical Risks, and Strategies for Their Minimization. *International Journal of
+> Molecular Sciences* 27:4818. <https://doi.org/10.3390/ijms27114818>. Open access under
+> CC BY 4.0.
+
+::: {.scan-note}
+Everything below is my own reading notes, transcribed from the handwritten pages. Where a word
+in my handwriting could not be read back it is marked [like this]{.unread}.
+:::
+
+## Safety of AAV in gene therapy
+
+Redrawn from the mind map on the notebook page.
+
+::: {.mindmap}
+
+[Safety of AAV in gene therapy]{.mm-hub}
+
+::: {.mm-branches}
+
+::: {.mm-branch}
+#### why AAV
+
+- high tissue tropism
+- low pathogenicity
+- capacity for sustained transgene expression
+
+100+ natural serotypes of AAV
+:::
+
+::: {.mm-branch}
+#### limitation: payload capacity
+
+truncated but functionally active versions of the gene that fit within capsid vectors are being
+developed
+
+(e.g. AAVrh74 for DMD)
+:::
+
+::: {.mm-branch .mm-minus}
+#### high doses to overcome biological barriers
+
+- hepatotoxicity
+- complement system activation, thrombotic microangiopathy, robust immune responses
+:::
+
+::: {.mm-branch}
+#### achieving stable & long-term transgene expression
+
+1. exclude infectious helper virus
+2. creation of self-complementary vectors (scAAV)
+3. tissue specific promoters for target area
+:::
+
+:::
+
+:::
+
+**AAV penetrates cell**
+
+::: {.chain}
+- binds to glycosylated receptors on cell surface
+- enters cell through clathrin-mediated endocytosis
+- uses cytoskeleton, moves through cytosol
+- AAV directed into nucleus
+- genetic material is released
+:::
+
+::: {.chain-side}
+some viral particles → proteasomes → reduces overall efficiency and transduction
+:::
+
+## Clinical experience with AAV
+
+- **Glybera** (rAAV1 carrying a copy of *LPL* under control of a CAG promoter) — was retracted
+  by FDA in 2017 due to high cost & inefficiencies
+- **Luxturna** (rAAV2 carrying *RPE65*) → no systemic immune reactions
+- **Zolgensma** (rAAV9 carrying *SMN1*)
+- **Upstaza & Kebilidi** (rAAV2 — eladocagene exuparvovec) → administered via IP injection, all
+  patients exhibited a sustained increase in binding & neutralizing antibody titers against AAV2
+  capsid
+
+<!-- -->
+
+- capsid proteins VP1 – VP3 govern interactions with cellular receptors and co-receptors
+- AAV9: unique ability to cross BBB in neonates and infants
+
+**CNS-specific route of administration:** intrathecal, intracerebroventricular, intraparenchymal
+administration.
+
+(+) AAVrh10 and AAV9 in [neurodegenerative diseases]{.unread} — [a word I could not read back]{.unread}
+of neurons at lower dosage.
+
+::: {.scan-note}
+In the margin of the printed paper, beside the serotype section: *I need to get more focus on the
+characteristics of the serotypes.* And beside capsid engineering and adaptive protocols:
+*read that now multiple times.*
+:::
+
+## Local / regional administration
+
+- vector into anatomically confined zone
+- physical isolation of vector
+- not associated with dose-dependent burden on liver, kidney or immune system
+
+→ application in ophthalmologic gene therapy
+
+**Risks:** patient's immunological status
+
+- molecular design of vector
+- dose
+- age
+- capsid design
+
+<!-- -->
+
+- serotype selection based of organ burden
+- immunosuppressiva do not always prevent antibody production
+
+## Strategies for reducing AAV therapy toxicity
+
+- corticosteroids
+- rapamycin
+- rituximab
+- mycophenolate mofetil
+- cyclosporine & tacrolimus
+
+In the margin, from the dose-reduction section: *rapamycin ↓ activates transcription factors*,
+and *riboswitches, capable of binding specific metabolites.*
+
+## Genetic engineering of a vector
+
+::: {.chain}
+- **CpG islands in vector DNA** — can trigger immune response via TLR9 activation
+- genome sequences depleted of CpG islands → evade TLR9 activation
+:::
+
+::: {.chain}
+- **double-stranded DNA RNA** — can activate → TLR3
+- [self-eliminating]{.unread} ITR → no activation
+:::
+
+- restricting foreign transgene expression to hepatocytes using a pseudotyped AAV vector
+  combined with hepatocyte-specific promoter has been shown to reduce immune response
+- neutralising AAV antibodies can make gene therapy ineffective
+- targeting immune-privileged organs may represent a potential strategy for successful
+  re-administration of gene therapy
+  - readministration of AAV in lungs due to unique immune environment promoting tolerance to
+    [harmless]{.unread} particles
+- plasmapheresis has shown to reduce NAb titers to low levels in sero-positive patients
+
+## Antibody removal, from the margins
+
+::: {.chain}
+- **IdeS**
+- cleaves IgG
+- Fab · Fc
+:::
+
+Beside the IdeS "therapeutic window" paragraph I wrote: *is AAV that fast though?* Beside the
+empty-capsid strategy: *reduction of efficiency without therapeutic payload.* And beside exo-AAV:
+*wow, [interesting]{.unread}.*
+
+## Premedication and post-infusion monitoring
+
+Bracketed in the margin of the printed pages, as the parts to come back to:
+
+- pre-screening of patient
+- Luxturna case study
+- Hemgenix
+- liver check every 1–2 w
+
+## Annotated scan
+
+::: {.scan-note}
+My own printed and annotated pages, plus the handwritten note pages, scanned back in. Only the
+pages I marked are here.
+:::
+
+```{=html}
+<div class="scan-gallery">
+  <figure><img src="scans/tsaregorodtseva2026/p-01.jpg" alt="Annotated page 1" loading="lazy"><figcaption>Page 1</figcaption></figure>
+  <figure><img src="scans/tsaregorodtseva2026/p-02.jpg" alt="Annotated page 2" loading="lazy"><figcaption>Page 2</figcaption></figure>
+  <figure><img src="scans/tsaregorodtseva2026/p-03.jpg" alt="Annotated page 3" loading="lazy"><figcaption>Page 3</figcaption></figure>
+  <figure><img src="scans/tsaregorodtseva2026/p-04.jpg" alt="Annotated page 4" loading="lazy"><figcaption>Page 4</figcaption></figure>
+  <figure><img src="scans/tsaregorodtseva2026/p-05.jpg" alt="Annotated page 5" loading="lazy"><figcaption>Page 5</figcaption></figure>
+  <figure><img src="scans/tsaregorodtseva2026/p-06.jpg" alt="Annotated page 6" loading="lazy"><figcaption>Page 6</figcaption></figure>
+  <figure><img src="scans/tsaregorodtseva2026/p-07.jpg" alt="Annotated page 7" loading="lazy"><figcaption>Page 7</figcaption></figure>
+  <figure><img src="scans/tsaregorodtseva2026/p-08.jpg" alt="Annotated page 8" loading="lazy"><figcaption>Page 8</figcaption></figure>
+  <figure><img src="scans/tsaregorodtseva2026/p-09.jpg" alt="Annotated page 9" loading="lazy"><figcaption>Page 9</figcaption></figure>
+  <figure><img src="scans/tsaregorodtseva2026/p-10.jpg" alt="Annotated page 10" loading="lazy"><figcaption>Page 10</figcaption></figure>
+  <figure><img src="scans/tsaregorodtseva2026/p-11.jpg" alt="Handwritten notes, clinical experience" loading="lazy"><figcaption>Notes 1</figcaption></figure>
+  <figure><img src="scans/tsaregorodtseva2026/p-12.jpg" alt="Handwritten mind map" loading="lazy"><figcaption>Notes 2, mind map</figcaption></figure>
+  <figure><img src="scans/tsaregorodtseva2026/p-13.jpg" alt="Handwritten notes, local administration" loading="lazy"><figcaption>Notes 3</figcaption></figure>
+  <figure><img src="scans/tsaregorodtseva2026/p-14.jpg" alt="Handwritten notes, TLR3 and readministration" loading="lazy"><figcaption>Notes 4</figcaption></figure>
+</div>
+```
+
+::: {.scan-note}
+Pages reproduced from Tsaregorodtseva et al. 2026, *International Journal of Molecular Sciences*
+27:4818, open access under CC BY 4.0. Handwriting and highlighting are mine.
+[Original paper](https://doi.org/10.3390/ijms27114818).
+:::

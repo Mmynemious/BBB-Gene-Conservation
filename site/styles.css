@@ -435,3 +435,97 @@ main.content dd em a, main.content dd p em a{ font-weight:400; }
 .pm-hint{margin:0;color:var(--a-ink-3)}
 .pm-scroll{overflow-x:auto}
 @media (max-width:700px){.pm-svg{min-width:680px}}
+
+/* ══ AAV + BBB focus: banner, mind maps, arrow chains ═══════════ */
+
+/* the focus switch button on the hub and literature pages */
+.focus-switch{
+  display:block;
+  border:1px solid var(--accent);
+  border-left:4px solid var(--accent);
+  border-radius:2px;
+  background:var(--tint);
+  padding:1.3rem 1.6rem;
+  margin:2rem 0 1.5rem;
+  text-decoration:none;
+  transition:background .18s ease, transform .18s ease;
+}
+main.content a.focus-switch{ border-bottom:1px solid var(--accent); }
+.focus-switch:hover{ background:#EEF4F4; transform:translateX(2px); }
+.focus-switch .fs-kicker{
+  display:block;
+  font-size:.66rem; font-weight:700; letter-spacing:.11em; text-transform:uppercase;
+  color:var(--accent); margin-bottom:.45rem;
+}
+.focus-switch .fs-title{
+  display:block;
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:1.5rem; font-weight:500; line-height:1.2; color:var(--text);
+  margin-bottom:.4rem;
+}
+.focus-switch .fs-sub{
+  display:block; font-size:.94rem; line-height:1.55; color:var(--text-2);
+}
+.focus-switch .fs-go{
+  display:inline-block; margin-top:.75rem;
+  font-size:.8rem; font-weight:500; letter-spacing:.05em; text-transform:uppercase;
+  color:var(--accent);
+}
+
+/* mind map: a hub with branches, redrawn from the notebook page */
+.mindmap{ margin:1.5rem 0 2rem; }
+.mm-hub{
+  display:block; text-align:center;
+  border:1.5px solid var(--text); border-radius:999px;
+  padding:.6rem 1.4rem; margin:0 auto 1.4rem;
+  max-width:30ch;
+  font-size:.98rem; font-weight:500; color:var(--text);
+  background:var(--page);
+}
+.mm-branches{
+  display:grid; gap:1rem;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+.mm-branch{
+  border:1px solid var(--line); border-top:3px solid var(--line-2);
+  border-radius:2px; padding:.9rem 1.1rem; background:var(--page);
+}
+.mm-branch > h4, .mm-branch > p:first-child strong{
+  margin:0 0 .5rem; font-size:.84rem; font-weight:600;
+  letter-spacing:.04em; color:var(--text);
+}
+.mm-branch h4{ margin-top:0 !important; }
+.mm-branch ul{ margin:0; padding-left:1.1rem; }
+.mm-branch li{ font-size:.89rem; line-height:1.55; color:var(--text-2); margin:0 0 .35rem; }
+.mm-branch li:last-child{ margin-bottom:0; }
+.mm-branch p{ font-size:.89rem; line-height:1.55; color:var(--text-2); margin:0 0 .5rem; }
+.mm-branch p:last-child{ margin-bottom:0; }
+.mm-branch.mm-minus{ border-top-color:var(--a-breaks); }
+.mm-branch.mm-plus{ border-top-color:var(--a-clean); }
+
+/* arrow chain: one step per line, her ↓ and → kept */
+.chain{
+  list-style:none; margin:1.1rem 0 1.6rem; padding:0;
+  border-left:2px solid var(--line-2); padding-left:1.1rem;
+}
+.chain li{
+  position:relative; font-size:.92rem; line-height:1.55;
+  color:var(--text-2); margin:0 0 1.15rem;
+}
+.chain li:last-child{ margin-bottom:0; }
+.chain li::after{
+  content:"↓"; position:absolute; left:-1.55rem; bottom:-1.05rem;
+  font-size:.85rem; color:var(--text-3);
+}
+.chain li:last-child::after{ content:none; }
+.chain li strong{ color:var(--text); font-weight:500; }
+.chain-side{
+  font-size:.86rem; color:var(--text-3); border-left:2px solid var(--line);
+  padding-left:.9rem; margin:.4rem 0 1.15rem;
+}
+
+/* a word I could not read in the handwriting */
+.unread{
+  font-style:italic; color:var(--a-breaks);
+  border-bottom:1px dotted var(--a-breaks);
+}
