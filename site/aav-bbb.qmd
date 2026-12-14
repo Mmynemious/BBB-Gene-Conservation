@@ -10,9 +10,9 @@ species, to how a gene therapy is actually delivered across the barrier. The pap
 about **AAV vectors** — their safety, the routes used to get them into the CNS, and the capsid
 engineering that decides where they end up.
 
-The notes on this page are transcribed from my handwritten pages, as written. Each paper has its
-own entry, with the mind maps and arrow diagrams redrawn, and the annotated scans at the bottom.
-Words I could not read back in my own handwriting are marked rather than guessed.
+Each paper is read against the same six fields as the rest of the
+[literature review](literature-review.qmd), then written up from my handwritten notes, with the
+annotated scans at the bottom of each entry.
 
 :::
 

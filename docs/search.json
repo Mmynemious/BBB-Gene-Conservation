@@ -32,77 +32,49 @@
     "href": "papers/xu2026.html",
     "title": "Xu 2026",
     "section": "",
-    "text": "Xu X (2026). Strategies of AAV capsid engineering for targeted delivery to brain, muscle, and retina. Frontiers in Molecular Biosciences 12:1750807. https://doi.org/10.3389/fmolb.2025.1750807. Open access under CC BY 4.0.\nRead 14/12/26."
+    "text": "Xu X (2026). Strategies of AAV capsid engineering for targeted delivery to brain, muscle, and retina. Frontiers in Molecular Biosciences 12:1750807. https://doi.org/10.3389/fmolb.2025.1750807. Open access under CC BY 4.0."
   },
   {
-    "objectID": "papers/xu2026.html#introduction",
-    "href": "papers/xu2026.html#introduction",
+    "objectID": "papers/xu2026.html#my-reading",
+    "href": "papers/xu2026.html#my-reading",
     "title": "Xu 2026",
-    "section": "Introduction",
-    "text": "Introduction\nAAV → small, non-enveloped parvoviruses, naturally replication-defective; requires helper functions for productive infection.\n\nrAAV (recombinant AAV)\n\n\nrep/cap genes\n→ trans\n\n\ntherapeutic cassette\n→ promoter, transgene, regulatory elements\n↓\ninverted terminal repeats (ITRs)\n\n\n\ncapsid → determines tropism (?); intracellular trafficking, and immunogenicity\nClinical-grade rAAV produced by\n\n3× transfection in HEK293 cells using plasmids encoding the vector genome, capsid & helper functions\nproducer cell lines with stably integrated components\nbaculovirus-Sf9 suspension systems"
+    "section": "My reading",
+    "text": "My reading\nAn AAV is a small, non-enveloped parvovirus, naturally replication-defective, and it needs helper functions to infect productively. In a recombinant AAV the rep and cap genes are supplied in trans, and what the vector carries instead is the therapeutic cassette — promoter, transgene and regulatory elements — flanked by the inverted terminal repeats. Clinical-grade rAAV is produced by triple transfection in HEK293 cells, by producer cell lines with stably integrated components, or by baculovirus-Sf9 suspension systems.\nThe capsid is the part this paper is about, because the capsid determines tropism, intracellular trafficking, and immunogenicity. Those three properties decide where the vector goes, whether it delivers its cargo once it arrives, and what the immune system does about it.\nWhat rAAV is used for. Gene replacement, gene editing with programmable nucleases and donor templates to correct in situ, and RNAi to silence pathogenic transcripts in liver and CNS.\nWhy engineering is needed at all. Clinically used capsids target human tissue incompletely, and the gap is filled with dose. That brings immune responses, hepatotoxicity and capillary-leak syndrome. There is a subtler cost too: receptor engagement without productive delivery means capsid arriving without its payload, which raises immunogenicity and complement activation while achieving nothing therapeutically. The retina is the exception where AAV already works well.\nSo capsid engineering has four aims: reduce off-target uptake, mainly liver tropism, through surface-residue modification and peptide insertion; lower immunogenicity by altering capsid epitopes and minimising empty particles; increase genome packaging; and, through all of these, reduce the capsid burden a patient receives."
   },
   {
-    "objectID": "papers/xu2026.html#raav-methods-gene-editing",
-    "href": "papers/xu2026.html#raav-methods-gene-editing",
+    "objectID": "papers/xu2026.html#capsid-engineering-for-the-barrier",
+    "href": "papers/xu2026.html#capsid-engineering-for-the-barrier",
     "title": "Xu 2026",
-    "section": "rAAV methods → gene editing",
-    "text": "rAAV methods → gene editing\n\ngene replacement → programmable nucleases / donor templates, correct in-situ\nRNAi → silence pathogenic transcripts in liver & CNS\n\n⊖ incomplete target of human tissue → immune response, hepatotoxicity, capillary-leak syndrome\n→ immune response, increased immunogenicity, complement activation + receptor engagement → delivery of AAV without payload\n⊕ for retina, AAV works better"
+    "section": "Capsid engineering for the barrier",
+    "text": "Capsid engineering for the barrier\nThe history here is a cautionary one about species.\nPHP.eB was the early BBB-penetrant, in mice, in 2016–2017 — and its crossing depends on the LY6A receptor, which mice have and humans do not. That is why the next generation was screened in primates instead: CAP-Mac, found by screening in marmoset and macaque, supported brain-wide gene transfer across several primate species, though its performance depends on species and on developmental stage. A related family transduced both the PNS and the CNS of marmoset and rhesus after intravenous dosing, with a 4- to 25-fold increase over AAV9.\nThe fix is to anchor the design to a receptor that humans actually have. Start from a BBB receptor, then build binding to it into the capsid. Transferrin receptor 1 (TfR1, CD71) is the worked example, and a 2024 vector, Bi-hTFR1, crosses human brain endothelial cell models. The other candidate is ALPL, alkaline phosphatase, which works across species: VCAP-102 binds human ALPL directly, and was reported to outperform AAV9 by 20–400× across multiple brain regions, in every animal species tested.\nTwo caveats I noted. Post-entry events — what happens after the vector is inside — affect how much transgene is actually expressed in human cells, so crossing is necessary but not sufficient. And CSF delivery remains an alternative for broad brain coverage, with newer bi-functional capsids designed for it.\n\nTwo capsid names in the CSF line of my notes could not be read back from my handwriting and are left out rather than guessed, as is one of the primate-family names."
   },
   {
-    "objectID": "papers/xu2026.html#capsid-engineering",
-    "href": "papers/xu2026.html#capsid-engineering",
+    "objectID": "papers/xu2026.html#retina-and-muscle",
+    "href": "papers/xu2026.html#retina-and-muscle",
     "title": "Xu 2026",
-    "section": "Capsid engineering",
-    "text": "Capsid engineering\n\ncapsid engineering\n\n\nreduce off-target uptake & immunogenicity\nreduce liver tropism (surface-residue modification, peptide insertion)\n\n\nlower immunogenicity\nby altering capsid epitopes + minimize empty particles\n\n\nincrease genome packaging\nmachine-learning based approaches\n\n\npossibly\nreduce capsid burden"
+    "section": "Retina, and muscle",
+    "text": "Retina, and muscle\nRetina: fine-tuning heparan sulfate binding. Intravitreal injection is clinically simple, which is its appeal, but it faces two hurdles — the inner limiting membrane and the vitreous gel.\n\n\nthe canonical capsid engages heparan sulfate proteoglycans through three spikes (R585/R588, R484, R487, K532)\nit is absorbed into the vitreous and the ILM\nwhich limits penetration into the deeper retinal layers\n\n\nTuning those residues so that HSPG interaction is weaker allows more, and deeper, absorption past the ILM: AAV2.7m8, with an acid insertion within the HSPG-binding region, performs better for this reason. But the engagement cannot simply be removed, because some HSPG binding is still needed for absorption in the first place. Reviews of ocular drug delivery also highlight the suprachoroidal route as a platform for retina-wide gene delivery and anti-VEGF suspension — so route and capsid design have to be chosen together.\nMuscle: lowering the dose through myotropism. In muscle the biological effect is missing in the diseases that need it most, Duchenne among them, and the answer so far has been more vector. That has had fatal failures, Sarepta’s AAVrh74 being the one named. What is needed is in-vivo capsid selection: combining strong myotropism with explicit liver and dorsal root ganglion detargeting is, as the paper puts it, the most direct route to widening the therapeutic index for systemic muscle gene therapy.\n\nIn the margin: but why is a high dosage needed for muscle gene therapy?!"
   },
   {
-    "objectID": "papers/xu2026.html#capsid-engineering-in-bbb",
-    "href": "papers/xu2026.html#capsid-engineering-in-bbb",
+    "objectID": "papers/xu2026.html#how-capsids-are-engineered",
+    "href": "papers/xu2026.html#how-capsids-are-engineered",
     "title": "Xu 2026",
-    "section": "Capsid engineering in BBB",
-    "text": "Capsid engineering in BBB\n\ncapsid engineering in BBB\n\n\nearly BBB-penetrants\nPHP.eB (in mice, 2016–2017)\n→ dependent on LY6A receptor in mice\n\n\nscreening in marmoset & macaque\n→ CAP-Mac\n\nsupported brain-wide gene transfer across several primate species\nage & species nuance-dependent\ndevelopmental stages\n\n\n\nCPNS17 family\ntransduced PNS and CNS of marmoset & rhesus after IV dosing (4–25 fold increase over AAV9)\n\n\npost-entry events\ncan affect how much transgene is expressed in human cells\n\n\nstart with BBB receptor\n↓ build binding into capsid\n[ex. TfR1 / CD71]\n2024: Bi-hTFR1 transverses human brain EC models\n\n\nCSF delivery\n→ broad brain coverage\n→ latest Bi-: AAV-Ep+, AAV-DB-3\n\n\n\nSolution → find endothelial receptor that mediates capsid transport\n\nALPL for cross-species BBB\nVCAP-102 with direct binding to human ALPL\nVCAP-102 was reported to outperform AAV9 by 20–400× across multiple brain regions, across all animal species tested"
+    "section": "How capsids are engineered",
+    "text": "How capsids are engineered\nThree approaches, each with a blind spot, and in practice they are combined.\n\n\n\n\n\n\n\n\nApproach\nWhat it does well\nWhere it fails\n\n\n\n\nDirected evolution\nBuilds large capsid libraries, selects in vivo under the relevant organ, route and species pressure, and reads the winners by deep sequencing. It optimises against real biological barriers, and it uncovers non-intuitive solutions — AAV2.7m8 for intravitreal delivery, VCAP-102 through the Trace platform\nManufacturing and immunological constraints are not part of the selection; assay cost is high, and selection bias dominates the first rounds\n\n\nRational design\nStarts from structural biophysics and known receptor-interacting loops or post-entry determinants, and creates receptor-targeted capsids such as the TfR1 binders. Good for multi-trait polishing, and it can be applied after directed evolution\nLimited to mechanisms already understood\n\n\nMachine learning\nMeasures sequences from a capsid library and proposes de novo ones, e.g. Fit4Function, prioritising variants that satisfy several traits at once, which shortens the path to a clinically relevant candidate\nAssay bias and domain shift. It works best with species-appropriate data, manufacturing readouts, and prospective validation\n\n\n\nImmunomodulation runs alongside all three: detargeting to avoid the tissues that cause trouble, and engineered IgG-cleaving enzymes to enable re-dosing in the presence of neutralizing antibodies."
   },
   {
-    "objectID": "papers/xu2026.html#retina-fine-tuning-heparan-sulfate-binding",
-    "href": "papers/xu2026.html#retina-fine-tuning-heparan-sulfate-binding",
+    "objectID": "papers/xu2026.html#discussion-and-what-regulators-ask-for",
+    "href": "papers/xu2026.html#discussion-and-what-regulators-ask-for",
     "title": "Xu 2026",
-    "section": "Retina: fine tuning heparan sulfate binding",
-    "text": "Retina: fine tuning heparan sulfate binding\n\nIVT → clinical simplicity\n⊖ 2 hurdles: ILM & vitreous gel\n\n\n\ncanonical capsid → engages with HSPGs with 3 spikes (R585/R588; R484, R487, K532)\nabsorption into vitreous / ILM\nlimits penetration into deeper retinal layers\n\n\n\n\nfine tuning these, so less HSPGs interaction, possibly more and deeper absorption into vitreous / ILM\nex. AAV2.7m8 → acid insertion within HSPG-binding\n⊕ improved performance\n\n\n→ HSPGs engagement is still needed for absorption\nReviews of ocular drug delivery highlight suprachoroidal as a platform route for retina-wide gene delivery & anti-VEGF suspension. AAV126: robust transduction. ∴ route & capsid design are important."
+    "section": "Discussion, and what regulators ask for",
+    "text": "Discussion, and what regulators ask for\nThe discussion comes back to dose. High amounts of empty capsids mean the particle dose (vp/kg) far exceeds the genome dose (vg/kg) that does the therapeutic work, and natural serotypes carry a hepatotoxicity risk at those levels. The aim is to reduce capsid burden, detarget the liver, improve packaging fidelity, and sharpen tissue specificity.\nFor a novel capsid, the evidence regulators expect is quantitative biodistribution in rodents and non-human primates, a mechanistic justification for the receptor-targeting strategy — binding affinity, cross-reactivity, saturability — manufacturing data including the empty-to-full ratio, and a justification of the dose selected.\nFuture directions. CNS programmes are expected to favour human-anchored mechanisms over mouse-derived ones; capsid optimization becomes multi-layered rather than single-trait; dose remains the most important parameter; and patient access and durability matter as much as efficacy. The targets named are receptor-defined BBB shuttles that would make systemic neurology gene therapy viable, office-based intravitreal or suprachoroidal ocular gene therapy, and muscle-predominant, liver-detargeted capsids for neuromuscular and cardiomyopathic disease."
   },
   {
-    "objectID": "papers/xu2026.html#muscle-dose-lowering-myotropism-with-liver-dorsal-root-ganglion-drg-detargeting",
-    "href": "papers/xu2026.html#muscle-dose-lowering-myotropism-with-liver-dorsal-root-ganglion-drg-detargeting",
+    "objectID": "papers/xu2026.html#how-it-relates-to-this-project",
+    "href": "papers/xu2026.html#how-it-relates-to-this-project",
     "title": "Xu 2026",
-    "section": "Muscle: dose-lowering myotropism with liver / dorsal root ganglion (DRG) detargeting",
-    "text": "Muscle: dose-lowering myotropism with liver / dorsal root ganglion (DRG) detargeting\n\nbiological positive effect is missing (DMD disease)\nhigher dosage needed; fatal failures (Sarepta’s AAVrh74)\nneed for in-vivo capsid selection\n\nCombining strong myotropism together with explicit liver and DRG detargeting represents the most direct route to widening the therapeutic index for systemic muscle gene therapy.\n\nIn the margin: but why is a high dosage needed for muscle gene therapy?!"
-  },
-  {
-    "objectID": "papers/xu2026.html#how-to-engineer-capsids",
-    "href": "papers/xu2026.html#how-to-engineer-capsids",
-    "title": "Xu 2026",
-    "section": "How to engineer capsids",
-    "text": "How to engineer capsids\nDirected evolution, rational design, AI. Redrawn from the mind map on the notebook page.\n\nHow to engineer capsids\n\n\nML\n\nmeasure sequences from capsid library\npropose de novo sequences\ne.g. Fit4Function\n\n⊖ assay bias, domain shift\nbest results with species-appropriate data → manufacturing readouts → prospective validations\n\n\ndirected evolution\n\noptimizes against real biological barriers\nbuilding large capsid libraries → select in-vivo under relevant organ / route / species pressure\nread winners through deep sequencing\nuncovers non-intuitive approaches, e.g. AAV2.7m8 for IVT, VCAP-102 through Trace platform\n\n⊖ manufacturing & immunological constraints; assay cost, selection bias (dominantly the first steps)\n\n\nrational design\n\ne.g. A587 Y → F in AAV2\nstructural biophysics\nrelies in receptor-interacting loops or post-entry determinants\ncan be done after directed evolution\n\n⊕ multi-trait polishing; create receptor-targeted capsids (e.g. TfR1)\n\n\n\nCapsid engineering workflow\n\nrational design: testable mechanism down to receptor usage, surface loop modifications, physicochemical properties & manufacturing constraints\ndirected evolution → large-scale sequence diversification & in-vivo selection under species- and route-appropriate conditions, generally empirical evidence of tropism, potency & detargeting\nML → prioritize variants that satisfy multiple traits → accelerate development of clinically relevant candidates\n\nImmunomodulation — detargeting — enabling re-dosing | neutralizing antibodies → engineered IgM cleaving enzymes"
-  },
-  {
-    "objectID": "papers/xu2026.html#discussion",
-    "href": "papers/xu2026.html#discussion",
-    "title": "Xu 2026",
-    "section": "Discussion",
-    "text": "Discussion\n\nhigh amounts of empty capsids → ↑↑ vp/kg over vg/kg\npathways!\nnatural serotypes → hepatotoxicity risk\n\n→ reducing of capsid burden vp/kg, detarget liver, enhance packaging fidelity, improve tissue specificity"
-  },
-  {
-    "objectID": "papers/xu2026.html#regulations-selected-ones",
-    "href": "papers/xu2026.html#regulations-selected-ones",
-    "title": "Xu 2026",
-    "section": "Regulations (selected ones)",
-    "text": "Regulations (selected ones)\n\nquantitative biodistribution of novel capsids in rodents & NHPs\nmechanistic justification for receptor-targeting strategy (binding affinity, cross-reactivity, saturability)\nmanufacturing data (spec. empty–full ratio)\njustify dose selection"
-  },
-  {
-    "objectID": "papers/xu2026.html#future-directions",
-    "href": "papers/xu2026.html#future-directions",
-    "title": "Xu 2026",
-    "section": "Future directions",
-    "text": "Future directions\n\nfuture CNS programs are expected to favour human-anchored mechanisms\nmulti-layered capsid optimization\ndosation as most important parameter\npatient access & durability\nreceptor-defined BBB shuttles making systematic neurology gene therapy viable\noffice-based intravitreal or suprachoroidal ocular gene therapy\nmuscle pre-dominant, liver detargeted capsids that unlock safe systematic treatment for neuromuscular and cardiomyopathic diseases"
+    "section": "How it relates to this project",
+    "text": "How it relates to this project\n\nPHP.eB is this project’s own argument, from the other direction. A vector that crosses the mouse barrier through a receptor humans do not have is a translational failure traced to one gene — the same shape as the Slco1c1 story in Song 2020, where a transporter present in mouse and absent in human breaks a disease model. Species differences at the barrier are not a theoretical concern; they decide whether a therapy works.\nIt names the receptors a conservation analysis would want to check. TfR1 and ALPL are the two the field is anchoring to, and how conserved they are between human, macaque and mouse is exactly the kind of question this project’s pipeline is built to answer."
   },
   {
     "objectID": "papers/xu2026.html#annotated-scan",
@@ -119,60 +91,46 @@
     "text": "Todd N, Owusu-Yaw B, Hines E, Li Z, McDannold N, Richardson RM, Maguire CA, Bei F (2026). Focused ultrasound-mediated AAV gene therapy: Unlocking a new space in the CNS delivery landscape. Molecular Therapy 35(1), in press. https://doi.org/10.1016/j.ymthe.2026.10.033."
   },
   {
-    "objectID": "papers/todd2026.html#the-paper-in-one-line",
-    "href": "papers/todd2026.html#the-paper-in-one-line",
+    "objectID": "papers/todd2026.html#my-reading",
+    "href": "papers/todd2026.html#my-reading",
     "title": "Todd et al. 2026",
-    "section": "The paper in one line",
-    "text": "The paper in one line\n\nAAVs as most advanced in-vivo platform for clinical use\n3 factors: vector dose, resulting delivery efficacy, volume of brain tissue covered\nfocused ultrasound mediated blood brain barrier opening (FUS-BBBO) within CNS delivery landscape\n\n\nFUS\n\n\nlocally increases BBB permeability\nat user-defined target\n\n\nAAV entry\nat high local concentration\n\n\nlimits transduction\nat off-targets\n\n\n\nOnly 2 AAV therapies are approved for CNS → Zolgensma (SMA) & Kebilidi (AADC)."
-  },
-  {
-    "objectID": "papers/todd2026.html#current-landscape-of-aav-delivery-to-the-brain",
-    "href": "papers/todd2026.html#current-landscape-of-aav-delivery-to-the-brain",
-    "title": "Todd et al. 2026",
-    "section": "Current landscape of AAV delivery to the brain",
-    "text": "Current landscape of AAV delivery to the brain\nThis review took collected data from 72 trials.\n\nall trials in the intravenous used naturally occurring AAV, wide range of neurological diseases\ndifferent routes of administration + disease target: direct IP · CSF, IT · high dose-delivery\n\nvector-dose. For AAVs there are up to 5 orders of magnitude differences in dosages → extraordinary challenge to children (even with body weight: magnitude of order 7!)\ndoses.\n\nnaturally occurring AAV: hepatotoxicity, neurotoxicity @ high dose → or death\non-target-toxicity (Capsida biotherapeutic’s CAP-003 for STXBP1 developmental & epileptic encephalopathy) → patient died of cerebral edema"
-  },
-  {
-    "objectID": "papers/todd2026.html#delivery-to-cns-bbb-barrier",
-    "href": "papers/todd2026.html#delivery-to-cns-bbb-barrier",
-    "title": "Todd et al. 2026",
-    "section": "Delivery to CNS & BBB barrier",
-    "text": "Delivery to CNS & BBB barrier\n\nto conquer BBB, following ideas are pursued\n\n\ndirect IP injection\nhighest local delivery efficiency, most reliable transduction of deep brain nuclei\n\n⊖ invasive\n⊖ limited volume of tissue targeted\n⊖ surgical trajectories\n\n\n\nCSF & IT routes\n→ less invasive\n\nCSF does not naturally penetrate parenchyma\nlow transduction efficiencies in brain nuclei\n\n\n\nintravenous\nwhole brain coverage\n\n⊖ high vector dose\n⊖ can cause disruptions in global BBB & brain transgene expression\n\n\n\n\n\nFocused ultrasound (FUS)\nnon-invasive, spatially targeted & transient increase in BBB permeability\n\nlow-intensity FUS temporarily widens tight junctions in BBB\nsafe & repeatable in 30+ clinical trials\nno clinical trial has yet tried FUS for AAVs\nneed for clinically feasible FUS\ncapsid engineering specifically for FUS"
+    "section": "My reading",
+    "text": "My reading\nAAVs are the most advanced in-vivo platform for clinical use, and the paper’s claim is that any CNS delivery is a compromise between three factors: the vector dose administered, the resulting delivery efficacy, and the volume of brain tissue covered. No existing route wins all three, and the paper’s proposal is that focused ultrasound could.\nOnly two AAV therapies are approved for the CNS: Zolgensma for spinal muscular atrophy, and Kebilidi for AADC deficiency. That is the whole clinical history, against 72 trials of candidates.\n\nThe three routes, and what each gives up\n\n\n\n\n\n\n\n\nRoute\nWhat it gives\nWhat it costs\n\n\n\n\nDirect intraparenchymal injection\nHighest local delivery efficiency, and the most reliable transduction of deep brain nuclei\nInvasive; limited volume of tissue targeted; surgical trajectories through healthy tissue\n\n\nCSF and intrathecal\nLess invasive\nCSF does not naturally penetrate the parenchyma, so transduction efficiency in brain nuclei is low\n\n\nIntravenous\nWhole brain coverage\nA high vector dose, and disruption of the global BBB and of brain transgene expression\n\n\n\nDose is the problem underneath all three. Across AAV trials there are up to five orders of magnitude of difference in dosage, and that is an extraordinary challenge in children, where body weight pushes the span to something like seven orders of magnitude. At high doses, naturally occurring AAVs are hepatotoxic and neurotoxic, and the outcome can be death. The toxicity is not always off-target either: Capsida Biotherapeutics’ CAP-003, for STXBP1 developmental and epileptic encephalopathy, caused a patient’s death from cerebral edema — on-target toxicity, in the tissue the therapy was aimed at.\n\n\nFocused ultrasound\nFocused ultrasound gives a non-invasive, spatially targeted and transient increase in BBB permeability: low-intensity FUS temporarily widens the tight junctions of the barrier at a user-defined target. The vector then enters at high local concentration, and transduction at off-target sites is limited by the same mechanism.\n\n\na short burst ultrasonic pressure wave\nmicrobubbles circulating in the vasculature\nthey cavitate and exert mechanical forces on the vessel walls\nthe barrier opens, and vector crosses by passive diffusion, from the bloodstream into the parenchyma\n\n\nFUS may also increase the presence of cellular vesicles. The typical parameters are a 500 kHz ultrasound frequency, ~0.3 MPa pressure, a ~10 µL/kg microbubble dose, and a ~10 ms burst repeated at 1 Hz for 120 s. That the barrier has opened is confirmed with a gadolinium-based contrast agent under MRI; it stays open for several hours and has closed by 24 h after treatment.\nThe technique is safe and repeatable across more than 30 clinical trials — but no clinical trial has yet tried it for AAVs. The clinical use so far is for antibodies: enhancing delivery of aducanumab in Alzheimer’s patients, over a reported FUS volume of 40 cc."
   },
   {
     "objectID": "papers/todd2026.html#volume-coverage",
     "href": "papers/todd2026.html#volume-coverage",
     "title": "Todd et al. 2026",
     "section": "Volume coverage",
-    "text": "Volume coverage\nWhere does AAV reach brain & how much?\n\ntargets needed: thalamus, basal ganglia, substantia nigra\nhow they can be reached effectively is a defining factor for IP & FUS\nrestricting delivery to anatomically relevant targets → lower immune response & transgene expression disruption\n\nFor BBB: volumes based on MRI measurements of gadolinium enhancement are used when reported. Gadolinium has similar spatial distribution as AAV → good estimator for BBB opening and resulting distribution of AAV extravasation.\nEx. uniQure’s phase I/II delivery of HTT-lowering AMT-130 therapy to Huntington’s disease by MRI-guided convection-enhanced infusion into caudate & putamen, in which the high-dose cohort (n = 12 at 36 months) showed a ~75% slowing of disease progression on cUHDRS.\n\nIn the margin: small brain volumes targeted are enough to slow disease!\n\n\nCosts / QCs\nAAV production $$$ — laborious — purification.\n→ $2,000 for 1 × 1013 vg of vector → for 100 kg patient: 1,000 × $2,000 = 2 mio."
+    "text": "Volume coverage\nThe question the paper keeps returning to is where the vector reaches in the brain, and how much of it arrives. The targets that need reaching are the thalamus, the basal ganglia and the substantia nigra, and whether they can be reached effectively is the defining factor for both intraparenchymal injection and FUS. Restricting delivery to anatomically relevant targets also lowers the immune response and the disruption of transgene expression elsewhere.\nHow the volume is measured. Reported volumes are based on MRI measurements of gadolinium enhancement. Gadolinium has a similar spatial distribution to AAV, which makes it a good estimator both of the barrier opening and of the resulting distribution of AAV extravasation.\nThat a small volume can be enough is the encouraging result here. In uniQure’s phase I/II trial of the HTT-lowering therapy AMT-130, delivered to Huntington’s patients by MRI-guided convection-enhanced infusion into the caudate and putamen, the high-dose cohort (n = 12, at 36 months) showed a ~75% slowing of disease progression on cUHDRS.\n\nIn the margin: small brain volumes targeted are enough to slow disease!"
   },
   {
-    "objectID": "papers/todd2026.html#delivery-efficacy",
-    "href": "papers/todd2026.html#delivery-efficacy",
+    "objectID": "papers/todd2026.html#delivery-efficacy-and-what-the-numbers-rest-on",
+    "href": "papers/todd2026.html#delivery-efficacy-and-what-the-numbers-rest-on",
     "title": "Todd et al. 2026",
-    "section": "Delivery efficacy",
-    "text": "Delivery efficacy\n\ndelivery efficacy\n\n\nintravenous\nnatural occurring AAV serotypes & engineered ones\n\niv AAV: lowest efficacy at 1–10% neuronal transduction\nwith engineered AAV in i.v.: 50% in deep structures & 90% in cortical structures\n\n\n\nIP\nachieves high efficacy at low dosage\n\n\nwhat the numbers rest on\n\nmainly based on animals or rare biopsy & post-mortem analysis\nnot a lot of data for FUS on AAV in humans\nefficacy based on neuronal transduction (for this paper at least)\n\n\n\n\nClinical FUS-BBBO: enhance delivery of antibodies such as aducanumab in Alzheimer’s disease patients. FUS volume reported: 40 cc.\nAAV-FUS in non-human primates: iv PHP.eB → striatum; high efficiency of AAV9 into cerebellum."
+    "section": "Delivery efficacy, and what the numbers rest on",
+    "text": "Delivery efficacy, and what the numbers rest on\nIntravenous delivery with naturally occurring serotypes has the lowest efficacy, at 1–10% neuronal transduction. With engineered AAVs, intravenous delivery reaches about 50% in deep structures and 90% in cortical structures. Intraparenchymal injection achieves high efficacy at low dosage. In non-human primates, intravenous PHP.eB reaches the striatum, and AAV9 transduces the cerebellum efficiently.\nThese numbers come mainly from animals, or from rare biopsy and post-mortem analysis, and there is not much data at all for FUS with AAV in humans. Efficacy here also means neuronal transduction specifically, at least in this paper, which leaves the other cell types of the brain out of the measure."
   },
   {
-    "objectID": "papers/todd2026.html#fus-in-existing-landscape",
-    "href": "papers/todd2026.html#fus-in-existing-landscape",
+    "objectID": "papers/todd2026.html#the-three-benchmarks-fus-would-have-to-meet",
+    "href": "papers/todd2026.html#the-three-benchmarks-fus-would-have-to-meet",
     "title": "Todd et al. 2026",
-    "section": "FUS in existing landscape",
-    "text": "FUS in existing landscape\n\n3 benchmarks\n\n\nvector dose 1 × 1013 vg/kg\n→ dosage without a lot of side effects + low manufacturing cost (1 order below Zolgensma)\n\n\ntreatment volume 20 cc of targeted brain tissue\n→ well beyond IP injection (+ limits exposure to unaffected brain regions)\n\n\nneuronal transduction efficiency of 50%\n→ therapeutic effect for a lot of neurological diseases (e.g. 50% MSH3 knockdown in ~50% of vulnerable neurons would delay motor onset in Huntington’s disease by 5+ years across a broad patient population)"
+    "section": "The three benchmarks FUS would have to meet",
+    "text": "The three benchmarks FUS would have to meet\nThe paper sets out what success would look like, which is the most useful part of it:\n\n\n\n\n\n\n\nBenchmark\nWhy that number\n\n\n\n\nVector dose of 1 × 1013 vg/kg\nA dose without many side effects, and with a low manufacturing cost — one order of magnitude below Zolgensma\n\n\nTreatment volume of 20 cc of targeted brain tissue\nWell beyond what intraparenchymal injection covers, while still limiting exposure of unaffected brain regions\n\n\nNeuronal transduction efficiency of 50%\nEnough for a therapeutic effect in many neurological diseases. The worked example: a 50% MSH3 knockdown in ~50% of vulnerable neurons would delay motor onset in Huntington’s disease by five or more years, across a broad patient population\n\n\n\nCost sits behind the dose benchmark. AAV production is expensive, laborious, and dependent on purification and quality control: roughly $2,000 per 1 × 1013 vg of vector, which for a 100 kg patient comes to 1,000 × $2,000, about $2 million of vector alone."
   },
   {
-    "objectID": "papers/todd2026.html#fus-treatment-protocols",
-    "href": "papers/todd2026.html#fus-treatment-protocols",
+    "objectID": "papers/todd2026.html#where-the-field-goes-next",
+    "href": "papers/todd2026.html#where-the-field-goes-next",
     "title": "Todd et al. 2026",
-    "section": "FUS treatment protocols",
-    "text": "FUS treatment protocols\n\n\nshort burst ultrasonic pressure wave\nmicrobubbles circulating in vasculature\ncavitate & exert mechanical forces on vessel walls\n\n\n\npassive diffusion (bloodstream → parenchyma)\nFUS might increase presence of cellular vesicles\n\nTypical parameters with FUS\n\n~500 kHz ultrasound frequency\n~0.3 MPa ultrasound pressure\n~10 µL/kg microbubble dose\n~10 ms ultrasound burst repeated at 1 Hz for 120 s\n\n→ proof BBB has opened up: gadolinium-based contrast under MRI; open for several hours (closed after 24 h post-treatment).\n\nsize of vector topic of investigation (in general parameter optimization with various vector sizes) → high FUS → vascular injuries\nscaling of FUS-BBBO → exploiting capabilities of phased arrays → ~20 cc within feasible clinical time"
+    "section": "Where the field goes next",
+    "text": "Where the field goes next\nVector size is itself under investigation, as part of a general parameter optimization across vector sizes, and too much FUS power causes vascular injury. Scaling FUS-BBBO means exploiting the capabilities of phased arrays, which could cover around 20 cc within a feasible clinical time.\nThe other half is the vector. AAV.CPP16, an AAV engineered to exploit the unique physiology of the BBB, achieved 70–90% delivery efficiency at 2 × 1012 – 2 × 1013 vg/kg in mouse. The greatest opportunity for FUS-mediated AAV, as the paper puts it, is targeted gene delivery to discrete but clinically important brain regions."
   },
   {
-    "objectID": "papers/todd2026.html#fus-optimized-aav-vectors-for-improved-efficacy",
-    "href": "papers/todd2026.html#fus-optimized-aav-vectors-for-improved-efficacy",
+    "objectID": "papers/todd2026.html#what-i-take-from-it",
+    "href": "papers/todd2026.html#what-i-take-from-it",
     "title": "Todd et al. 2026",
-    "section": "FUS optimized AAV vectors for improved efficacy",
-    "text": "FUS optimized AAV vectors for improved efficacy\n\nAAV vector exploiting unique physiology of BBB → AAV.CPP16 achieved 70–90% delivery efficiency at doses of 2e12 – 2e13 vg/kg (in mouse)\ngreatest opportunity for FUS-mediated AAV: targeted gene delivery to discrete but clinically important brain regions"
+    "section": "What I take from it",
+    "text": "What I take from it\nThis is the paper that makes the barrier a quantity rather than a wall. It can be opened on purpose, in a known volume, for a known number of hours, and the cost of not opening it is a dose high enough to be toxic. It also sets up Xu 2026 directly: focused ultrasound changes the barrier, capsid engineering changes the vector, and the two are being developed as alternative answers to the same problem."
   },
   {
     "objectID": "papers/todd2026.html#annotated-scan",
@@ -480,7 +438,7 @@
     "href": "aav-bbb.html",
     "title": "AAVs and the Blood–Brain Barrier",
     "section": "",
-    "text": "The project’s reading has switched focus: from how conserved the barrier’s genes are between species, to how a gene therapy is actually delivered across the barrier. The papers here are about AAV vectors — their safety, the routes used to get them into the CNS, and the capsid engineering that decides where they end up.\nThe notes on this page are transcribed from my handwritten pages, as written. Each paper has its own entry, with the mind maps and arrow diagrams redrawn, and the annotated scans at the bottom. Words I could not read back in my own handwriting are marked rather than guessed."
+    "text": "The project’s reading has switched focus: from how conserved the barrier’s genes are between species, to how a gene therapy is actually delivered across the barrier. The papers here are about AAV vectors — their safety, the routes used to get them into the CNS, and the capsid engineering that decides where they end up.\nEach paper is read against the same six fields as the rest of the literature review, then written up from my handwritten notes, with the annotated scans at the bottom of each entry."
   },
   {
     "objectID": "aav-bbb.html#papers",
@@ -868,53 +826,46 @@
     "text": "Tsaregorodtseva TS, Radyukhina MA, Ayupova AI, Solovyeva VV, Sufianov AA, Sufianova GZ, Rizvanov AA (2026). Safety of Adeno-Associated Viral Vectors in Gene Therapy: Mechanisms of Toxicity, Clinical Risks, and Strategies for Their Minimization. International Journal of Molecular Sciences 27:4818. https://doi.org/10.3390/ijms27114818. Open access under CC BY 4.0."
   },
   {
-    "objectID": "papers/tsaregorodtseva2026.html#safety-of-aav-in-gene-therapy",
-    "href": "papers/tsaregorodtseva2026.html#safety-of-aav-in-gene-therapy",
+    "objectID": "papers/tsaregorodtseva2026.html#my-reading",
+    "href": "papers/tsaregorodtseva2026.html#my-reading",
     "title": "Tsaregorodtseva et al. 2026",
-    "section": "Safety of AAV in gene therapy",
-    "text": "Safety of AAV in gene therapy\nRedrawn from the mind map on the notebook page.\n\nSafety of AAV in gene therapy\n\n\nwhy AAV\n\nhigh tissue tropism\nlow pathogenicity\ncapacity for sustained transgene expression\n\n100+ natural serotypes of AAV\n\n\nlimitation: payload capacity\ntruncated but functionally active versions of the gene that fit within capsid vectors are being developed\n(e.g. AAVrh74 for DMD)\n\n\nhigh doses to overcome biological barriers\n\nhepatotoxicity\ncomplement system activation, thrombotic microangiopathy, robust immune responses\n\n\n\nachieving stable & long-term transgene expression\n\nexclude infectious helper virus\ncreation of self-complementary vectors (scAAV)\ntissue specific promoters for target area\n\n\n\n\nAAV penetrates cell\n\n\nbinds to glycosylated receptors on cell surface\nenters cell through clathrin-mediated endocytosis\nuses cytoskeleton, moves through cytosol\nAAV directed into nucleus\ngenetic material is released\n\n\n\nsome viral particles → proteasomes → reduces overall efficiency and transduction"
+    "section": "My reading",
+    "text": "My reading\nThe paper is an argument about one trade-off, and it is worth holding on to: AAV’s efficacy is dose-dependent, and so is its toxicity. Most of the review follows from that single sentence.\nWhy AAV in the first place. It has high tissue tropism, low pathogenicity, and the capacity for sustained transgene expression. There are more than 100 natural serotypes to choose from, and the capsid proteins VP1 to VP3 govern how a vector interacts with cellular receptors and co-receptors, which is what makes that choice meaningful.\nThe limitation is payload capacity. The genome a capsid can carry is small, which rules out large genes outright. The workaround is to shorten the gene: truncated but functionally active versions that fit inside the capsid are being developed, and AAVrh74 for Duchenne muscular dystrophy is the worked example.\nHow the vector gets in. The route matters because several of the engineering strategies later in the paper are attempts to interrupt it at one step.\n\n\nAAV binds to glycosylated receptors on the cell surface\nit enters the cell through clathrin-mediated endocytosis\nit uses the cytoskeleton to move through the cytosol\nit is directed into the nucleus\nthe genetic material is released\n\n\nNot every particle completes the route. Some are diverted to the proteasome, which reduces the overall efficiency of transduction.\nThe cost of high doses. High doses are needed to overcome biological barriers, and they bring hepatotoxicity, complement system activation, thrombotic microangiopathy, and robust immune responses against the capsid or the transgene product.\nMaking expression last. Three developments made stable, long-term transgene expression possible: excluding the infectious helper virus, creating self-complementary vectors (scAAV), and using tissue-specific promoters so that the transgene is expressed only in the target cells."
   },
   {
     "objectID": "papers/tsaregorodtseva2026.html#clinical-experience-with-aav",
     "href": "papers/tsaregorodtseva2026.html#clinical-experience-with-aav",
     "title": "Tsaregorodtseva et al. 2026",
     "section": "Clinical experience with AAV",
-    "text": "Clinical experience with AAV\n\nGlybera (rAAV1 carrying a copy of LPL under control of a CAG promoter) — was retracted by FDA in 2017 due to high cost & inefficiencies\nLuxturna (rAAV2 carrying RPE65) → no systemic immune reactions\nZolgensma (rAAV9 carrying SMN1)\nUpstaza & Kebilidi (rAAV2 — eladocagene exuparvovec) → administered via IP injection, all patients exhibited a sustained increase in binding & neutralizing antibody titers against AAV2 capsid\n\n\n\ncapsid proteins VP1 – VP3 govern interactions with cellular receptors and co-receptors\nAAV9: unique ability to cross BBB in neonates and infants\n\nCNS-specific route of administration: intrathecal, intracerebroventricular, intraparenchymal administration.\n(+) AAVrh10 and AAV9 in neurodegenerative diseases — illegible of neurons at lower dosage.\n\nIn the margin, beside the serotype section: I need to get more focus on the characteristics of the serotypes. And beside capsid engineering and adaptive protocols: read that now multiple times."
+    "text": "Clinical experience with AAV\nThe approved therapies, and what each one shows:\n\n\n\n\n\n\n\n\nTherapy\nVector\nWhat it shows\n\n\n\n\nGlybera\nrAAV1 carrying a copy of LPL under a CAG promoter\nWithdrawn in 2017 — not for safety, but for cost and inefficiency\n\n\nLuxturna\nrAAV2 carrying RPE65\nSubretinal delivery, with no systemic immune reactions\n\n\nZolgensma\nrAAV9 carrying SMN1\nSystemic delivery reaching the CNS\n\n\nUpstaza and Kebilidi\nrAAV2, eladocagene exuparvovec\nIntraputaminal injection, yet all patients developed sustained binding and neutralizing antibody titres against the AAV2 capsid\n\n\n\nThat last row is the one that surprised me. The CNS is supposed to be immune-privileged, and the injection is local, and the antibody response happens anyway.\nGetting into the CNS. AAV9 has the unique ability to cross the blood–brain barrier in neonates and infants. The CNS-specific routes of administration are intrathecal, intracerebroventricular and intraparenchymal. AAVrh10 and AAV9 are the two serotypes used in neurodegenerative disease, and both reach neurons at a lower dose than a systemic route would need.\n\nIn the margin, beside the serotype section: I need to get more focus on the characteristics of the serotypes. And beside capsid engineering and adaptive protocols: read that now multiple times."
   },
   {
-    "objectID": "papers/tsaregorodtseva2026.html#local-regional-administration",
-    "href": "papers/tsaregorodtseva2026.html#local-regional-administration",
+    "objectID": "papers/tsaregorodtseva2026.html#local-and-regional-administration",
+    "href": "papers/tsaregorodtseva2026.html#local-and-regional-administration",
     "title": "Tsaregorodtseva et al. 2026",
-    "section": "Local / regional administration",
-    "text": "Local / regional administration\n\nvector into anatomically confined zone\nphysical isolation of vector\nnot associated with dose-dependent burden on liver, kidney or immune system\n\n→ application in ophthalmologic gene therapy\nRisks: patient’s immunological status\n\nmolecular design of vector\ndose\nage\ncapsid design\n\n\n\nserotype selection based of organ burden\nimmunosuppressiva do not always prevent antibody production"
+    "section": "Local and regional administration",
+    "text": "Local and regional administration\nPutting the vector into an anatomically confined zone isolates it physically, and that avoids the dose-dependent burden on liver, kidney and immune system that systemic delivery carries. It is why ophthalmologic gene therapy has been the easiest setting for AAV.\nWhat decides the risk is not one thing but five: the patient’s immunological status, the molecular design of the vector, the dose, the age of the patient, and the capsid design. Serotype selection follows from the organ burden one is willing to accept — and immunosuppression does not always prevent antibody production, so it cannot be relied on to rescue a bad choice. The drugs used to reduce toxicity are corticosteroids, rapamycin, rituximab, mycophenolate mofetil, cyclosporine and tacrolimus."
   },
   {
-    "objectID": "papers/tsaregorodtseva2026.html#strategies-for-reducing-aav-therapy-toxicity",
-    "href": "papers/tsaregorodtseva2026.html#strategies-for-reducing-aav-therapy-toxicity",
+    "objectID": "papers/tsaregorodtseva2026.html#engineering-the-vector-itself",
+    "href": "papers/tsaregorodtseva2026.html#engineering-the-vector-itself",
     "title": "Tsaregorodtseva et al. 2026",
-    "section": "Strategies for reducing AAV therapy toxicity",
-    "text": "Strategies for reducing AAV therapy toxicity\n\ncorticosteroids\nrapamycin\nrituximab\nmycophenolate mofetil\ncyclosporine & tacrolimus\n\n\nIn the margin, from the dose-reduction section: rapamycin ↓ activates transcription factors, and riboswitches, capable of binding specific metabolites."
+    "section": "Engineering the vector itself",
+    "text": "Engineering the vector itself\nThe alternative to suppressing the patient’s immune system is to make the vector less visible to it.\nCpG islands. CpG motifs in the vector DNA trigger an immune response through TLR9 activation, so genome sequences are depleted of CpG islands to evade it. Double-stranded DNA and RNA activate TLR3 in a comparable way, and a modified ITR avoids that activation.\nTissue restriction. Restricting transgene expression to hepatocytes, using a pseudotyped AAV vector together with a hepatocyte-specific promoter, has been shown to reduce the immune response.\nRe-administration. Neutralising antibodies can make a second dose ineffective, which is the central problem for any disease needing more than one treatment. Two routes around it: targeting immune-privileged organs, the lung being the example because its immune environment promotes tolerance to foreign particles; and plasmapheresis, which reduces neutralizing antibody titres to low levels in seropositive patients. A third is enzymatic: IdeS, a bacterial enzyme, cleaves IgG into Fab and Fc fragments, opening a window in which the vector can be given.\n\nIn the margin, beside the IdeS “therapeutic window” paragraph: is AAV that fast though? Beside the empty-capsid strategy: reduction of efficiency without therapeutic payload. And beside exo-AAV: wow, interesting.\n\nDose reduction. If less vector is needed, less toxicity follows. Rapamycin can be used to activate the transcription factors driving the transgene, and riboswitches — non-coding RNA molecules that bind specific metabolites — can switch expression on and off. Their small size is the point, in a vector with so little room to spare."
   },
   {
-    "objectID": "papers/tsaregorodtseva2026.html#genetic-engineering-of-a-vector",
-    "href": "papers/tsaregorodtseva2026.html#genetic-engineering-of-a-vector",
+    "objectID": "papers/tsaregorodtseva2026.html#monitoring-in-practice",
+    "href": "papers/tsaregorodtseva2026.html#monitoring-in-practice",
     "title": "Tsaregorodtseva et al. 2026",
-    "section": "Genetic engineering of a vector",
-    "text": "Genetic engineering of a vector\n\n\nCpG islands in vector DNA — can trigger immune response via TLR9 activation\ngenome sequences depleted of CpG islands → evade TLR9 activation\n\n\n\n\ndouble-stranded DNA RNA — can activate → TLR3\nself-eliminating ITR → no activation\n\n\n\nrestricting foreign transgene expression to hepatocytes using a pseudotyped AAV vector combined with hepatocyte-specific promoter has been shown to reduce immune response\nneutralising AAV antibodies can make gene therapy ineffective\ntargeting immune-privileged organs may represent a potential strategy for successful re-administration of gene therapy\n\nreadministration of AAV in lungs due to unique immune environment promoting tolerance to harmless particles\n\nplasmapheresis has shown to reduce NAb titers to low levels in sero-positive patients"
+    "section": "Monitoring, in practice",
+    "text": "Monitoring, in practice\nThe parts of the monitoring sections I marked to come back to: the pre-screening of the patient before infusion, the Luxturna case study, the Hemgenix adverse-event profile, and the liver check every one to two weeks that Roctavian requires."
   },
   {
-    "objectID": "papers/tsaregorodtseva2026.html#antibody-removal-from-the-margins",
-    "href": "papers/tsaregorodtseva2026.html#antibody-removal-from-the-margins",
+    "objectID": "papers/tsaregorodtseva2026.html#what-i-take-from-it",
+    "href": "papers/tsaregorodtseva2026.html#what-i-take-from-it",
     "title": "Tsaregorodtseva et al. 2026",
-    "section": "Antibody removal, from the margins",
-    "text": "Antibody removal, from the margins\n\n\nIdeS\ncleaves IgG\nFab · Fc\n\n\n\nIn the margin, beside the IdeS “therapeutic window” paragraph: is AAV that fast though? Beside the empty-capsid strategy: reduction of efficiency without therapeutic payload. And beside exo-AAV: wow, interesting."
-  },
-  {
-    "objectID": "papers/tsaregorodtseva2026.html#premedication-and-post-infusion-monitoring",
-    "href": "papers/tsaregorodtseva2026.html#premedication-and-post-infusion-monitoring",
-    "title": "Tsaregorodtseva et al. 2026",
-    "section": "Premedication and post-infusion monitoring",
-    "text": "Premedication and post-infusion monitoring\nBracketed in the margin of the printed pages, as the parts to come back to:\n\npre-screening of patient\nLuxturna case study\nHemgenix\nliver check every 1–2 w"
+    "section": "What I take from it",
+    "text": "What I take from it\nThis paper belongs in a project about the blood–brain barrier because it sets out what the delivery problem actually costs. If a vector could be put exactly where it is needed, most of the toxicity in this review would not arise, because it is a consequence of the dose required to get past a barrier in the first place. That is the thread the other two papers pick up: focused ultrasound in Todd 2026 opens the barrier so that a lower dose suffices, and capsid engineering in Xu 2026 changes the vector so that it crosses on its own."
   },
   {
     "objectID": "papers/tsaregorodtseva2026.html#annotated-scan",

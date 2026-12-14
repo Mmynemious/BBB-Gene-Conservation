@@ -8,248 +8,139 @@ subtitle: "Focused ultrasound-mediated AAV gene therapy: unlocking a new space i
 > landscape. *Molecular Therapy* 35(1), in press.
 > <https://doi.org/10.1016/j.ymthe.2026.10.033>.
 
-::: {.scan-note}
-**How to read this entry.** Everything below is my own reading notes, transcribed from the
-handwritten pages in the order I wrote them. Words I could not read back in my own handwriting
-are marked [like this]{.unread} rather than guessed. The mind maps and arrow chains are redrawn
-from the notebook pages, and the scans themselves are at the bottom.
+| Field | |
+|---|---|
+| **Year** | 2026, in press for January 2027 |
+| **Models** | **A review of 72 clinical trials**, with supporting data from mice and non-human primates. Every intravenous trial in the set used a naturally occurring AAV |
+| **Brain region** | **Named explicitly**, and the point of the paper. Thalamus, basal ganglia and substantia nigra are the targets that matter; caudate and putamen in the Huntington's example; striatum and cerebellum in the primate work |
+| **Measures** | **Delivery**: neuronal transduction efficiency, volume of brain tissue covered, and vector dose |
+| **Method** | Review of trial data, framed against focused ultrasound blood–brain barrier opening (FUS-BBBO) |
+| **Cross-species stats** | **None.** Human, primate and mouse results are reported side by side, not compared statistically |
+
+: {tbl-colwidths="[22,78]"}
+
+## My reading
+
+AAVs are the most advanced in-vivo platform for clinical use, and the paper's claim is that any
+CNS delivery is a compromise between **three factors**: the vector dose administered, the
+resulting delivery efficacy, and the volume of brain tissue covered. No existing route wins all
+three, and the paper's proposal is that **focused ultrasound** could.
+
+**Only two AAV therapies are approved for the CNS**: Zolgensma for spinal muscular atrophy, and
+Kebilidi for AADC deficiency. That is the whole clinical history, against 72 trials of
+candidates.
+
+### The three routes, and what each gives up
+
+| Route | What it gives | What it costs |
+|---|---|---|
+| **Direct intraparenchymal injection** | Highest local delivery efficiency, and the most reliable transduction of deep brain nuclei | Invasive; limited volume of tissue targeted; surgical trajectories through healthy tissue |
+| **CSF and intrathecal** | Less invasive | CSF does not naturally penetrate the parenchyma, so transduction efficiency in brain nuclei is low |
+| **Intravenous** | Whole brain coverage | A high vector dose, and disruption of the global BBB and of brain transgene expression |
+
+: {tbl-colwidths="[26,36,38]"}
+
+**Dose is the problem underneath all three.** Across AAV trials there are up to **five orders of
+magnitude** of difference in dosage, and that is an extraordinary challenge in children, where
+body weight pushes the span to something like seven orders of magnitude. At high doses, naturally
+occurring AAVs are hepatotoxic and neurotoxic, and the outcome can be death. The toxicity is not
+always off-target either: Capsida Biotherapeutics' CAP-003, for *STXBP1* developmental and
+epileptic encephalopathy, caused a patient's death from cerebral edema — on-target toxicity, in
+the tissue the therapy was aimed at.
+
+### Focused ultrasound
+
+Focused ultrasound gives a **non-invasive, spatially targeted and transient** increase in BBB
+permeability: low-intensity FUS temporarily widens the tight junctions of the barrier at a
+user-defined target. The vector then enters at high local concentration, and transduction at
+off-target sites is limited by the same mechanism.
+
+::: {.chain}
+- a **short burst ultrasonic pressure wave**
+- **microbubbles** circulating in the vasculature
+- they **cavitate and exert mechanical forces** on the vessel walls
+- the barrier opens, and vector crosses by **passive diffusion**, from the bloodstream into the parenchyma
 :::
 
-## The paper in one line
+FUS may also increase the presence of cellular vesicles. The typical parameters are a **500 kHz**
+ultrasound frequency, **~0.3 MPa** pressure, a **~10 µL/kg** microbubble dose, and a **~10 ms**
+burst repeated at **1 Hz for 120 s**. That the barrier has opened is confirmed with a
+gadolinium-based contrast agent under MRI; it stays open for several hours and has closed by 24 h
+after treatment.
 
-- AAVs as most advanced in-vivo platform for clinical use
-- 3 factors: vector dose, resulting delivery efficacy, volume of brain tissue covered
-- focused ultrasound mediated blood brain barrier opening (FUS-BBBO) within CNS delivery
-  landscape
-
-::: {.mindmap}
-
-[FUS]{.mm-hub}
-
-::: {.mm-branches}
-
-::: {.mm-branch .mm-plus}
-#### locally increases BBB permeability
-
-at user-defined target
-:::
-
-::: {.mm-branch .mm-plus}
-#### AAV entry
-
-at high local concentration
-:::
-
-::: {.mm-branch .mm-plus}
-#### limits transduction
-
-at off-targets
-:::
-
-:::
-
-:::
-
-Only 2 AAV therapies are approved for CNS → Zolgensma (SMA) & Kebilidi (AADC).
-
-## Current landscape of AAV delivery to the brain
-
-This review took collected data from 72 trials.
-
-- all trials in the intravenous used naturally occurring AAV, wide range of neurological
-  diseases
-- different routes of administration + disease target: direct IP · CSF, IT · high dose-delivery
-
-**vector-dose.** For AAVs there are up to 5 orders of magnitude differences in dosages →
-extraordinary challenge to children (even with body weight: magnitude of order 7!)
-
-**doses.**
-
-- naturally occurring AAV: hepatotoxicity, neurotoxicity @ high dose → or death
-- on-target-toxicity (Capsida biotherapeutic's CAP-003 for *STXBP1* developmental & epileptic
-  encephalopathy) → patient died of cerebral edema
-
-## Delivery to CNS & BBB barrier
-
-::: {.mindmap}
-
-[to conquer BBB, following ideas are pursued]{.mm-hub}
-
-::: {.mm-branches}
-
-::: {.mm-branch}
-#### direct IP injection
-
-highest local delivery efficiency, most reliable transduction of deep brain nuclei
-
-- ⊖ invasive
-- ⊖ limited volume of tissue targeted
-- ⊖ surgical trajectories
-:::
-
-::: {.mm-branch}
-#### CSF & IT routes
-
-→ less invasive
-
-- CSF does not naturally penetrate parenchyma
-- low transduction efficiencies in brain nuclei
-:::
-
-::: {.mm-branch}
-#### intravenous
-
-whole brain coverage
-
-- ⊖ high vector dose
-- ⊖ can cause disruptions in global BBB & brain transgene expression
-:::
-
-:::
-
-:::
-
-### Focused ultrasound (FUS)
-
-non-invasive, spatially targeted & transient increase in BBB permeability
-
-- low-intensity FUS temporarily widens tight junctions in BBB
-- safe & repeatable in 30+ clinical trials
-- no clinical trial has yet tried FUS for AAVs
-- need for clinically feasible FUS
-- capsid engineering specifically for FUS
+The technique is **safe and repeatable across more than 30 clinical trials** — but **no clinical
+trial has yet tried it for AAVs**. The clinical use so far is for antibodies: enhancing delivery
+of aducanumab in Alzheimer's patients, over a reported FUS volume of 40 cc.
 
 ## Volume coverage
 
-**Where does AAV reach brain & how much?**
+The question the paper keeps returning to is where the vector reaches in the brain, and how much
+of it arrives. The targets that need reaching are the thalamus, the basal ganglia and the
+substantia nigra, and whether they can be reached effectively is the defining factor for both
+intraparenchymal injection and FUS. Restricting delivery to anatomically relevant targets also
+lowers the immune response and the disruption of transgene expression elsewhere.
 
-- targets needed: thalamus, basal ganglia, substantia nigra
-- how they can be reached effectively is a defining factor for IP & FUS
-- restricting delivery to anatomically relevant targets → lower immune response & transgene
-  expression disruption
+**How the volume is measured.** Reported volumes are based on MRI measurements of gadolinium
+enhancement. Gadolinium has a similar spatial distribution to AAV, which makes it a good
+estimator both of the barrier opening and of the resulting distribution of AAV extravasation.
 
-**For BBB:** volumes based on MRI measurements of gadolinium enhancement are used when reported.
-Gadolinium has similar spatial distribution as AAV → good estimator for BBB opening and resulting
-distribution of AAV extravasation.
-
-Ex. uniQure's phase I/II delivery of *HTT*-lowering AMT-130 therapy to Huntington's disease by
-MRI-guided convection-enhanced infusion into caudate & putamen, in which the high-dose cohort
-(n = 12 at 36 months) showed a ~75% slowing of disease progression on cUHDRS.
+**That a small volume can be enough** is the encouraging result here. In uniQure's phase I/II
+trial of the *HTT*-lowering therapy AMT-130, delivered to Huntington's patients by MRI-guided
+convection-enhanced infusion into the caudate and putamen, the high-dose cohort (n = 12, at 36
+months) showed a **~75% slowing of disease progression** on cUHDRS.
 
 ::: {.scan-note}
 **In the margin:** *small brain volumes targeted are enough to slow disease!*
 :::
 
-### Costs / QCs
+## Delivery efficacy, and what the numbers rest on
 
-AAV production $$$ — laborious — purification.
+Intravenous delivery with naturally occurring serotypes has the **lowest efficacy, at 1–10%
+neuronal transduction**. With engineered AAVs, intravenous delivery reaches about **50% in deep
+structures and 90% in cortical structures**. Intraparenchymal injection achieves high efficacy at
+low dosage. In non-human primates, intravenous PHP.eB reaches the striatum, and AAV9 transduces
+the cerebellum efficiently.
 
-→ $2,000 for 1 × 10^13^ vg of vector → for 100 kg patient: 1,000 × $2,000 = 2 mio.
+These numbers come mainly from animals, or from rare biopsy and post-mortem analysis, and there
+is **not much data at all for FUS with AAV in humans**. Efficacy here also means neuronal
+transduction specifically, at least in this paper, which leaves the other cell types of the brain
+out of the measure.
 
-## Delivery efficacy
+## The three benchmarks FUS would have to meet
 
-::: {.mindmap}
+The paper sets out what success would look like, which is the most useful part of it:
 
-[delivery efficacy]{.mm-hub}
+| Benchmark | Why that number |
+|---|---|
+| **Vector dose of 1 × 10^13^ vg/kg** | A dose without many side effects, and with a low manufacturing cost — one order of magnitude below Zolgensma |
+| **Treatment volume of 20 cc of targeted brain tissue** | Well beyond what intraparenchymal injection covers, while still limiting exposure of unaffected brain regions |
+| **Neuronal transduction efficiency of 50%** | Enough for a therapeutic effect in many neurological diseases. The worked example: a 50% *MSH3* knockdown in ~50% of vulnerable neurons would delay motor onset in Huntington's disease by five or more years, across a broad patient population |
 
-::: {.mm-branches}
+: {tbl-colwidths="[32,68]"}
 
-::: {.mm-branch}
-#### intravenous
+**Cost sits behind the dose benchmark.** AAV production is expensive, laborious, and dependent on
+purification and quality control: roughly **$2,000 per 1 × 10^13^ vg** of vector, which for a
+100 kg patient comes to 1,000 × $2,000, about **$2 million** of vector alone.
 
-natural occurring AAV serotypes & engineered ones
+## Where the field goes next
 
-- iv AAV: lowest efficacy at 1–10% neuronal transduction
-- with engineered AAV in i.v.: 50% in deep structures & 90% in cortical structures
-:::
+Vector size is itself under investigation, as part of a general parameter optimization across
+vector sizes, and too much FUS power causes vascular injury. Scaling FUS-BBBO means exploiting
+the capabilities of phased arrays, which could cover around 20 cc within a feasible clinical
+time.
 
-::: {.mm-branch}
-#### IP
+The other half is the vector. AAV.CPP16, an AAV engineered to exploit the unique physiology of
+the BBB, achieved **70–90% delivery efficiency at 2 × 10^12^ – 2 × 10^13^ vg/kg** in mouse. The
+greatest opportunity for FUS-mediated AAV, as the paper puts it, is targeted gene delivery to
+**discrete but clinically important brain regions**.
 
-achieves high efficacy at low dosage
-:::
+## What I take from it
 
-::: {.mm-branch}
-#### what the numbers rest on
-
-- mainly based on animals or rare biopsy & post-mortem analysis
-- not a lot of data for FUS on AAV in humans
-- efficacy based on neuronal transduction (for this paper at least)
-:::
-
-:::
-
-:::
-
-**Clinical FUS-BBBO:** enhance delivery of antibodies such as aducanumab in Alzheimer's disease
-patients. FUS volume reported: 40 cc.
-
-**AAV-FUS in non-human primates:** iv PHP.eB → striatum; high efficiency of AAV9 into cerebellum.
-
-## FUS in existing landscape
-
-::: {.mindmap}
-
-[3 benchmarks]{.mm-hub}
-
-::: {.mm-branches}
-
-::: {.mm-branch}
-#### vector dose 1 × 10^13^ vg/kg
-
-→ dosage without a lot of side effects + low manufacturing cost (1 order below Zolgensma)
-:::
-
-::: {.mm-branch}
-#### treatment volume 20 cc of targeted brain tissue
-
-→ well beyond IP injection (+ limits exposure to unaffected brain regions)
-:::
-
-::: {.mm-branch}
-#### neuronal transduction efficiency of 50%
-
-→ therapeutic effect for a lot of neurological diseases (e.g. 50% *MSH3* knockdown in ~50% of
-vulnerable neurons would delay motor onset in Huntington's disease by 5+ years across a broad
-patient population)
-:::
-
-:::
-
-:::
-
-## FUS treatment protocols
-
-::: {.chain}
-- short burst ultrasonic pressure wave
-- microbubbles circulating in vasculature
-- cavitate & exert mechanical forces on vessel walls
-:::
-
-- passive diffusion (bloodstream → parenchyma)
-- FUS might increase presence of cellular vesicles
-
-**Typical parameters with FUS**
-
-- ~500 kHz ultrasound frequency
-- ~0.3 MPa ultrasound pressure
-- ~10 µL/kg microbubble dose
-- ~10 ms ultrasound burst repeated at 1 Hz for 120 s
-
-→ proof BBB has opened up: gadolinium-based contrast under MRI; open for several hours (closed
-after 24 h post-treatment).
-
-- size of vector topic of investigation (in general parameter optimization with various vector
-  sizes) → high FUS → vascular injuries
-- scaling of FUS-BBBO → exploiting capabilities of phased arrays → ~20 cc within feasible
-  clinical time
-
-## FUS optimized AAV vectors for improved efficacy
-
-- AAV vector exploiting unique physiology of BBB → AAV.CPP16 achieved 70–90% delivery efficiency
-  at doses of 2e12 – 2e13 vg/kg (in mouse)
-- greatest opportunity for FUS-mediated AAV: targeted gene delivery to discrete but clinically
-  important brain regions
+This is the paper that makes the barrier a quantity rather than a wall. It can be opened on
+purpose, in a known volume, for a known number of hours, and the cost of not opening it is a dose
+high enough to be toxic. It also sets up [Xu 2026](xu2026.qmd) directly: focused ultrasound
+changes the barrier, capsid engineering changes the vector, and the two are being developed as
+alternative answers to the same problem.
 
 ## Annotated scan
 
