@@ -7,9 +7,13 @@ subtitle: "Strategies of AAV capsid engineering for targeted delivery to brain, 
 > retina. *Frontiers in Molecular Biosciences* 12:1750807.
 > <https://doi.org/10.3389/fmolb.2025.1750807>. Open access under CC BY 4.0.
 
+*Read 14/12/26.*
+
 ::: {.scan-note}
-Read 14/12/26. Everything below is my own reading notes, transcribed from the handwritten pages.
-Where a word in my handwriting could not be read back it is marked [like this]{.unread}.
+**How to read this entry.** Everything below is my own reading notes, transcribed from the
+handwritten pages in the order I wrote them. Words I could not read back in my own handwriting
+are marked [like this]{.unread} rather than guessed. The mind maps and arrow chains are redrawn
+from the notebook pages, and the scans themselves are at the bottom.
 :::
 
 ## Introduction
@@ -17,7 +21,9 @@ Where a word in my handwriting could not be read back it is marked [like this]{.
 AAV → small, non-enveloped parvoviruses, naturally replication-defective; requires helper
 functions for productive infection.
 
-**rAAV (recombinant AAV)**
+::: {.mindmap}
+
+[rAAV (recombinant AAV)]{.mm-hub}
 
 ::: {.mm-branches}
 
@@ -35,6 +41,8 @@ functions for productive infection.
 ↓
 
 inverted terminal repeats (ITRs)
+:::
+
 :::
 
 :::
@@ -198,7 +206,7 @@ Combining strong myotropism together with explicit liver and DRG detargeting rep
 direct route to widening the therapeutic index for systemic muscle gene therapy.
 
 ::: {.scan-note}
-**But why is a high dosage needed for muscle gene therapy?!**
+**In the margin:** *but why is a high dosage needed for muscle gene therapy?!*
 :::
 
 ## How to engineer capsids

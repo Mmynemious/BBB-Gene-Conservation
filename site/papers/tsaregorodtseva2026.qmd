@@ -10,8 +10,10 @@ subtitle: "Safety of adeno-associated viral vectors in gene therapy: mechanisms 
 > CC BY 4.0.
 
 ::: {.scan-note}
-Everything below is my own reading notes, transcribed from the handwritten pages. Where a word
-in my handwriting could not be read back it is marked [like this]{.unread}.
+**How to read this entry.** Everything below is my own reading notes, transcribed from the
+handwritten pages in the order I wrote them. Words I could not read back in my own handwriting
+are marked [like this]{.unread} rather than guessed. The mind maps and arrow chains are redrawn
+from the notebook pages, and the scans themselves are at the bottom.
 :::
 
 ## Safety of AAV in gene therapy
@@ -94,13 +96,13 @@ some viral particles → proteasomes → reduces overall efficiency and transduc
 **CNS-specific route of administration:** intrathecal, intracerebroventricular, intraparenchymal
 administration.
 
-(+) AAVrh10 and AAV9 in [neurodegenerative diseases]{.unread} — [a word I could not read back]{.unread}
-of neurons at lower dosage.
+(+) AAVrh10 and AAV9 in [neurodegenerative diseases]{.unread} — [illegible]{.unread} of neurons
+at lower dosage.
 
 ::: {.scan-note}
-In the margin of the printed paper, beside the serotype section: *I need to get more focus on the
-characteristics of the serotypes.* And beside capsid engineering and adaptive protocols:
-*read that now multiple times.*
+**In the margin,** beside the serotype section: *I need to get more focus on the characteristics
+of the serotypes.* And beside capsid engineering and adaptive protocols: *read that now multiple
+times.*
 :::
 
 ## Local / regional administration
@@ -131,8 +133,10 @@ characteristics of the serotypes.* And beside capsid engineering and adaptive pr
 - mycophenolate mofetil
 - cyclosporine & tacrolimus
 
-In the margin, from the dose-reduction section: *rapamycin ↓ activates transcription factors*,
+::: {.scan-note}
+**In the margin,** from the dose-reduction section: *rapamycin ↓ activates transcription factors*,
 and *riboswitches, capable of binding specific metabolites.*
+:::
 
 ## Genetic engineering of a vector
 
@@ -163,9 +167,11 @@ and *riboswitches, capable of binding specific metabolites.*
 - Fab · Fc
 :::
 
-Beside the IdeS "therapeutic window" paragraph I wrote: *is AAV that fast though?* Beside the
-empty-capsid strategy: *reduction of efficiency without therapeutic payload.* And beside exo-AAV:
-*wow, [interesting]{.unread}.*
+::: {.scan-note}
+**In the margin,** beside the IdeS "therapeutic window" paragraph: *is AAV that fast though?*
+Beside the empty-capsid strategy: *reduction of efficiency without therapeutic payload.* And
+beside exo-AAV: *wow, [interesting]{.unread}.*
+:::
 
 ## Premedication and post-infusion monitoring
 

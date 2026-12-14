@@ -125,8 +125,8 @@ table.audit-reg td.s-v{white-space:nowrap}
   --accent:#175A67;
   --accent-hover:#0F454F;
   --text:#1A1D1B;
-  --text-2:#4E5654;
-  --text-3:#7B8582;
+  --text-2:#3A403E;
+  --text-3:#5F6A67;
   --line:#E2E6E3;
   --line-2:#CBD2CE;
   --page:#FFFFFF;
@@ -377,14 +377,14 @@ main.content dd em a, main.content dd p em a{ font-weight:400; }
 }
 .scan-gallery figure{ margin:0; }
 .scan-gallery figcaption{
-  font-size:.78rem;
-  color:var(--text-3);
+  font-size:.8rem;
+  color:var(--text-2);
   margin-top:.4rem;
   font-variant-numeric:tabular-nums;
 }
 .scan-note{
-  font-size:.9rem;
-  color:var(--text-2);
+  font-size:.92rem;
+  color:var(--text);
   border-left:2px solid var(--line-2);
   padding-left:1rem;
   margin:0 0 1.25rem;
@@ -464,7 +464,7 @@ main.content a.focus-switch{ border-bottom:1px solid var(--accent); }
   margin-bottom:.4rem;
 }
 .focus-switch .fs-sub{
-  display:block; font-size:.94rem; line-height:1.55; color:var(--text-2);
+  display:block; font-size:.94rem; line-height:1.55; color:var(--text);
 }
 .focus-switch .fs-go{
   display:inline-block; margin-top:.75rem;
@@ -496,9 +496,9 @@ main.content a.focus-switch{ border-bottom:1px solid var(--accent); }
 }
 .mm-branch h4{ margin-top:0 !important; }
 .mm-branch ul{ margin:0; padding-left:1.1rem; }
-.mm-branch li{ font-size:.89rem; line-height:1.55; color:var(--text-2); margin:0 0 .35rem; }
+.mm-branch li{ font-size:.89rem; line-height:1.58; color:var(--text); margin:0 0 .35rem; }
 .mm-branch li:last-child{ margin-bottom:0; }
-.mm-branch p{ font-size:.89rem; line-height:1.55; color:var(--text-2); margin:0 0 .5rem; }
+.mm-branch p{ font-size:.89rem; line-height:1.58; color:var(--text); margin:0 0 .5rem; }
 .mm-branch p:last-child{ margin-bottom:0; }
 .mm-branch.mm-minus{ border-top-color:var(--a-breaks); }
 .mm-branch.mm-plus{ border-top-color:var(--a-clean); }
@@ -509,8 +509,8 @@ main.content a.focus-switch{ border-bottom:1px solid var(--accent); }
   border-left:2px solid var(--line-2); padding-left:1.1rem;
 }
 .chain li{
-  position:relative; font-size:.92rem; line-height:1.55;
-  color:var(--text-2); margin:0 0 1.15rem;
+  position:relative; font-size:.92rem; line-height:1.58;
+  color:var(--text); margin:0 0 1.15rem;
 }
 .chain li:last-child{ margin-bottom:0; }
 .chain li::after{
@@ -520,7 +520,7 @@ main.content a.focus-switch{ border-bottom:1px solid var(--accent); }
 .chain li:last-child::after{ content:none; }
 .chain li strong{ color:var(--text); font-weight:500; }
 .chain-side{
-  font-size:.86rem; color:var(--text-3); border-left:2px solid var(--line);
+  font-size:.88rem; color:var(--text-2); border-left:2px solid var(--line);
   padding-left:.9rem; margin:.4rem 0 1.15rem;
 }
 

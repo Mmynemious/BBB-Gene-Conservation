@@ -9,8 +9,10 @@ subtitle: "Focused ultrasound-mediated AAV gene therapy: unlocking a new space i
 > <https://doi.org/10.1016/j.ymthe.2026.10.033>.
 
 ::: {.scan-note}
-Everything below is my own reading notes, transcribed from the handwritten pages. Where a word
-in my handwriting could not be read back it is marked [like this]{.unread}.
+**How to read this entry.** Everything below is my own reading notes, transcribed from the
+handwritten pages in the order I wrote them. Words I could not read back in my own handwriting
+are marked [like this]{.unread} rather than guessed. The mind maps and arrow chains are redrawn
+from the notebook pages, and the scans themselves are at the bottom.
 :::
 
 ## The paper in one line
@@ -69,7 +71,9 @@ extraordinary challenge to children (even with body weight: magnitude of order 7
 
 ## Delivery to CNS & BBB barrier
 
-To conquer BBB, following ideas are pursued.
+::: {.mindmap}
+
+[to conquer BBB, following ideas are pursued]{.mm-hub}
 
 ::: {.mm-branches}
 
@@ -103,6 +107,8 @@ whole brain coverage
 
 :::
 
+:::
+
 ### Focused ultrasound (FUS)
 
 non-invasive, spatially targeted & transient increase in BBB permeability
@@ -131,7 +137,7 @@ MRI-guided convection-enhanced infusion into caudate & putamen, in which the hig
 (n = 12 at 36 months) showed a ~75% slowing of disease progression on cUHDRS.
 
 ::: {.scan-note}
-**Small brain volumes targeted are enough to slow disease!**
+**In the margin:** *small brain volumes targeted are enough to slow disease!*
 :::
 
 ### Costs / QCs
@@ -182,7 +188,9 @@ patients. FUS volume reported: 40 cc.
 
 ## FUS in existing landscape
 
-3 benchmarks:
+::: {.mindmap}
+
+[3 benchmarks]{.mm-hub}
 
 ::: {.mm-branches}
 
@@ -204,6 +212,8 @@ patients. FUS volume reported: 40 cc.
 → therapeutic effect for a lot of neurological diseases (e.g. 50% *MSH3* knockdown in ~50% of
 vulnerable neurons would delay motor onset in Huntington's disease by 5+ years across a broad
 patient population)
+:::
+
 :::
 
 :::
