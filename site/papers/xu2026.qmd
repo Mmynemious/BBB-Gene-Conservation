@@ -1,0 +1,318 @@
+---
+title: "Xu 2026"
+subtitle: "Strategies of AAV capsid engineering for targeted delivery to brain, muscle, and retina"
+---
+
+> Xu X (2026). Strategies of AAV capsid engineering for targeted delivery to brain, muscle, and
+> retina. *Frontiers in Molecular Biosciences* 12:1750807.
+> <https://doi.org/10.3389/fmolb.2025.1750807>. Open access under CC BY 4.0.
+
+::: {.scan-note}
+Read 14/12/26. Everything below is my own reading notes, transcribed from the handwritten pages.
+Where a word in my handwriting could not be read back it is marked [like this]{.unread}.
+:::
+
+## Introduction
+
+AAV → small, non-enveloped parvoviruses, naturally replication-defective; requires helper
+functions for productive infection.
+
+**rAAV (recombinant AAV)**
+
+::: {.mm-branches}
+
+::: {.mm-branch}
+#### rep/cap genes
+
+→ trans
+:::
+
+::: {.mm-branch}
+#### therapeutic cassette
+
+→ promoter, transgene, regulatory elements
+
+↓
+
+inverted terminal repeats (ITRs)
+:::
+
+:::
+
+capsid → determines tropism (?); intracellular trafficking, and immunogenicity
+
+**Clinical-grade rAAV produced by**
+
+- 3× transfection in HEK293 cells using plasmids encoding the vector genome, capsid & helper
+  functions
+- producer cell lines with stably integrated components
+- baculovirus-Sf9 suspension systems
+
+## rAAV methods → gene editing
+
+- gene replacement → programmable nucleases / donor templates, correct in-situ
+- RNAi → silence pathogenic transcripts in liver & CNS
+
+⊖ incomplete target of human **tissue** → immune response, hepatotoxicity, capillary-leak
+syndrome
+
+→ immune response, increased immunogenicity, complement activation + receptor engagement →
+delivery of **AAV without payload**
+
+⊕ for retina, AAV works better
+
+## Capsid engineering
+
+::: {.mindmap}
+
+[capsid engineering]{.mm-hub}
+
+::: {.mm-branches}
+
+::: {.mm-branch}
+#### reduce off-target uptake & immunogenicity
+
+reduce liver tropism (surface-residue modification, peptide insertion)
+:::
+
+::: {.mm-branch}
+#### lower immunogenicity
+
+by altering capsid epitopes + minimize empty particles
+:::
+
+::: {.mm-branch}
+#### increase genome packaging
+
+machine-learning based approaches
+:::
+
+::: {.mm-branch}
+#### possibly
+
+reduce capsid burden
+:::
+
+:::
+
+:::
+
+## Capsid engineering in BBB
+
+::: {.mindmap}
+
+[capsid engineering in BBB]{.mm-hub}
+
+::: {.mm-branches}
+
+::: {.mm-branch}
+#### early BBB-penetrants
+
+PHP.eB (in mice, 2016–2017)
+
+→ dependent on LY6A receptor in mice
+:::
+
+::: {.mm-branch}
+#### screening in marmoset & macaque
+
+→ CAP-Mac
+
+- supported brain-wide gene transfer across several primate species
+- age & species nuance-dependent
+- developmental stages
+:::
+
+::: {.mm-branch}
+#### [CPNS17]{.unread} family
+
+transduced PNS and CNS of marmoset & rhesus after IV dosing (4–25 fold increase over AAV9)
+:::
+
+::: {.mm-branch}
+#### post-entry events
+
+can affect how much transgene is expressed in human cells
+:::
+
+::: {.mm-branch}
+#### start with BBB receptor
+
+↓ build binding into capsid
+
+[ex. TfR1 / CD71]
+
+2024: Bi-hTFR1 transverses human brain EC models
+:::
+
+::: {.mm-branch}
+#### CSF delivery
+
+→ broad brain coverage
+
+→ latest Bi-: [AAV-Ep+]{.unread}, [AAV-DB-3]{.unread}
+:::
+
+:::
+
+:::
+
+**Solution** → find endothelial receptor that mediates capsid transport
+
+- ALPL for cross-species BBB
+- VCAP-102 with direct binding to human ALPL
+- VCAP-102 was reported to outperform AAV9 by 20–400× across multiple brain regions, across all
+  animal species tested
+
+## Retina: fine tuning heparan sulfate binding
+
+- IVT → clinical simplicity
+- ⊖ 2 hurdles: ILM & vitreous gel
+
+::: {.chain}
+- **canonical capsid** → engages with HSPGs with 3 spikes (R585/R588; R484, R487, K532)
+- absorption into vitreous / ILM
+- limits penetration into deeper retinal layers
+:::
+
+::: {.chain}
+- fine tuning these, so less HSPGs interaction, possibly more and deeper absorption into
+  vitreous / ILM
+- ex. AAV2.7m8 → acid insertion within HSPG-binding
+- ⊕ improved performance
+:::
+
+→ HSPGs engagement is still needed for absorption
+
+Reviews of ocular drug delivery highlight suprachoroidal as a platform route for retina-wide gene
+delivery & anti-VEGF suspension. [AAV126]{.unread}: robust transduction. ∴ route & capsid design
+are important.
+
+## Muscle: dose-lowering myotropism with liver / dorsal root ganglion (DRG) detargeting
+
+- biological positive effect is missing (DMD disease)
+- higher dosage needed; fatal failures (Sarepta's AAVrh74)
+- need for in-vivo capsid selection
+
+Combining strong myotropism together with explicit liver and DRG detargeting represents the most
+direct route to widening the therapeutic index for systemic muscle gene therapy.
+
+::: {.scan-note}
+**But why is a high dosage needed for muscle gene therapy?!**
+:::
+
+## How to engineer capsids
+
+Directed evolution, rational design, AI. Redrawn from the mind map on the notebook page.
+
+::: {.mindmap}
+
+[How to engineer capsids]{.mm-hub}
+
+::: {.mm-branches}
+
+::: {.mm-branch}
+#### ML
+
+- measure sequences from capsid library
+- propose de novo sequences
+- e.g. Fit4Function
+
+⊖ assay bias, domain shift
+
+best results with species-appropriate data → manufacturing readouts → prospective validations
+:::
+
+::: {.mm-branch}
+#### directed evolution
+
+- optimizes against real biological barriers
+- building large capsid libraries → select in-vivo under relevant organ / route / species
+  pressure
+- read winners through deep sequencing
+- uncovers non-intuitive approaches, e.g. AAV2.7m8 for IVT, VCAP-102 through Trace platform
+
+⊖ manufacturing & immunological constraints; assay cost, selection bias (dominantly the first
+steps)
+:::
+
+::: {.mm-branch}
+#### rational design
+
+- e.g. [A587]{.unread} Y → F in AAV2
+- structural biophysics
+- relies in receptor-interacting loops or post-entry determinants
+- can be done after directed evolution
+
+⊕ multi-trait polishing; create receptor-targeted capsids (e.g. TfR1)
+:::
+
+:::
+
+:::
+
+**Capsid engineering workflow**
+
+- rational design: testable mechanism down to receptor usage, surface loop modifications,
+  physicochemical properties & manufacturing constraints
+- directed evolution → large-scale sequence diversification & in-vivo selection under species-
+  and route-appropriate conditions, generally empirical evidence of tropism, potency &
+  detargeting
+- ML → prioritize variants that satisfy multiple traits → accelerate development of clinically
+  relevant candidates
+
+**Immunomodulation** — detargeting — enabling re-dosing | neutralizing antibodies → engineered
+[IgM]{.unread} cleaving enzymes
+
+## Discussion
+
+- high amounts of empty capsids → ↑↑ vp/kg over vg/kg
+- pathways!
+- natural serotypes → hepatotoxicity risk
+
+→ reducing of capsid burden vp/kg, detarget liver, enhance packaging fidelity, improve tissue
+specificity
+
+## Regulations (selected ones)
+
+- quantitative biodistribution of novel capsids in rodents & NHPs
+- mechanistic justification for receptor-targeting strategy (binding affinity, cross-reactivity,
+  saturability)
+- manufacturing data (spec. empty–full ratio)
+- justify dose selection
+
+## Future directions
+
+- future CNS programs are expected to favour human-anchored mechanisms
+- multi-layered capsid optimization
+- dosation as most important parameter
+- patient access & durability
+- receptor-defined BBB shuttles making systematic neurology gene therapy viable
+- office-based intravitreal or suprachoroidal ocular gene therapy
+- muscle pre-dominant, liver detargeted capsids that unlock safe systematic treatment for
+  neuromuscular and cardiomyopathic diseases
+
+## Annotated scan
+
+::: {.scan-note}
+My handwritten note pages and the printed first page, scanned back in.
+:::
+
+```{=html}
+<div class="scan-gallery">
+  <figure><img src="scans/xu2026/p-01.jpg" alt="Handwritten notes, introduction" loading="lazy"><figcaption>Notes 1</figcaption></figure>
+  <figure><img src="scans/xu2026/p-02.jpg" alt="Handwritten notes, rAAV methods and capsid engineering" loading="lazy"><figcaption>Notes 2</figcaption></figure>
+  <figure><img src="scans/xu2026/p-03.jpg" alt="Handwritten notes, capsid engineering in BBB" loading="lazy"><figcaption>Notes 3</figcaption></figure>
+  <figure><img src="scans/xu2026/p-04.jpg" alt="Handwritten notes, retina and muscle" loading="lazy"><figcaption>Notes 4</figcaption></figure>
+  <figure><img src="scans/xu2026/p-05.jpg" alt="Handwritten notes, how to engineer capsids" loading="lazy"><figcaption>Notes 5</figcaption></figure>
+  <figure><img src="scans/xu2026/p-06.jpg" alt="Handwritten notes, workflow and discussion" loading="lazy"><figcaption>Notes 6</figcaption></figure>
+  <figure><img src="scans/xu2026/p-07.jpg" alt="Handwritten notes, regulations and future directions" loading="lazy"><figcaption>Notes 7</figcaption></figure>
+  <figure><img src="scans/xu2026/p-08.jpg" alt="Annotated first page" loading="lazy"><figcaption>Page 1</figcaption></figure>
+</div>
+```
+
+::: {.scan-note}
+Page reproduced from Xu 2026, *Frontiers in Molecular Biosciences* 12:1750807, open access under
+CC BY 4.0. Handwriting and highlighting are mine.
+[Original paper](https://doi.org/10.3389/fmolb.2025.1750807).
+:::
