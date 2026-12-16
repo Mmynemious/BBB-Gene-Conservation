@@ -21,6 +21,22 @@ annotated scans at the bottom of each entry.
 ::: {.paper-list}
 
 ::: {.paper-card}
+### [Wang et al. 2024](papers/wang2024.qmd)
+
+::: {.paper-meta}
+[2024]{.pm} [Review]{.pm} [AAV biology to clinic]{.pm} [Six disease areas]{.pm}
+:::
+
+The whole pipeline in one review: what an AAV is, how it enters a cell, how it is engineered and
+manufactured, and what it is curing in which trial — ocular, neurological, metabolic,
+haematological, neuromuscular and cardiovascular. For the barrier, the useful split is between
+stereotactic injection into one structure and whole-CNS transduction by an intravenous dose that
+has to cross on its own.
+
+[Read the entry →](papers/wang2024.qmd)
+:::
+
+::: {.paper-card}
 ### [Tsaregorodtseva et al. 2026](papers/tsaregorodtseva2026.qmd)
 
 ::: {.paper-meta}

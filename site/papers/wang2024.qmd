@@ -1,0 +1,309 @@
+---
+title: "Wang et al. 2024"
+subtitle: "Adeno-associated virus as a delivery vector for gene therapy of human diseases"
+---
+
+> Wang J-H, Gessler DJ, Zhan W, Gallagher TL, Gao G (2024). Adeno-associated virus as a delivery
+> vector for gene therapy of human diseases. *Signal Transduction and Targeted Therapy* 9:78.
+> <https://doi.org/10.1038/s41392-024-01780-w>. Open access under CC BY 4.0.
+
+| Field | |
+|---|---|
+| **Year** | Published online 3 April 2024 |
+| **Models** | **A review**, with no new data. Human clinical trials across six disease areas, supported by mouse and non-human primate work |
+| **Brain region** | **None in particular.** The CNS appears as a delivery problem: stereotactic injection into a defined structure, versus whole-CNS transduction by intravenous or CSF routes |
+| **Measures** | **Clinical outcomes and vector performance**: transduction, transgene expression, antibody titres, adverse events |
+| **Method** | Review spanning AAV biology, vector engineering, manufacturing, and the trial landscape |
+| **Cross-species stats** | **None.** Serotype tropism in rhesus monkey and in human tissue is reported side by side, not tested |
+
+: {tbl-colwidths="[22,78]"}
+
+This is the broadest of the AAV papers so far: where [Tsaregorodtseva 2026](tsaregorodtseva2026.qmd)
+is about safety and [Xu 2026](xu2026.qmd) about capsids, this one walks the whole pipeline, from
+what an AAV is to what it is curing in which trial.
+
+## Gene therapy strategies
+
+Three strategies, which differ in what they do to the genome:
+
+- **gene therapy** — supplying a working copy of a faulty gene
+- **gene silencing therapy** — switching a harmful gene off
+- **genome editing** — changing the sequence itself, which is reversible and versatile
+
+Each can be done **in vivo**, delivering the vector into the patient, or **ex vivo**, taking
+cells out, modifying them, and putting them back.
+
+::: {.scan-note}
+Why the distinction matters: ex vivo means the modified cells can be checked before they go
+back, but only works for tissues you can remove and return, such as blood. The brain is not one
+of them, so CNS gene therapy is in vivo, and the vector has to find the target itself.
+:::
+
+**CRISPR has revolutionized the landscape of gene therapy**, enabling precise gene editing
+delivered into cells via rAAV — the editing tool and the delivery vehicle are two separate
+problems, and AAV is the answer to the second.
+
+## AAV biology
+
+The capsid is **made out of VPs**, the viral proteins, and that is what **defines the serotype**.
+Serotype is therefore not a label added afterwards: it is the outer surface of the particle, and
+it decides both which tissue the vector enters and which antibodies recognise it.
+
+**Wild-type AAV cannot independently replicate or produce new viral particles**, but it can
+establish a latent infection by **persisting as an episomal circular monomer** — the genome stays
+in the nucleus as a free circle rather than inserting itself into the host's chromosomes.
+
+::: {.scan-note}
+Why that matters: because the genome stays episomal, AAV rarely disrupts a host gene, which is
+the safety advantage over integrating vectors. The cost is that the episome is diluted as cells
+divide, which is why durability is an open question later in the paper.
+:::
+
+There are **12 AAV serotypes and 1000+ variants**, recovered from adenovirus stocks, from humans
+and from non-human primates. **Neutralizing antibodies against AAV2, AAV1, AAV7 and AAV8 are the
+most prevalent**, and **40–80% of people carry neutralizing antibodies against wild-type AAV** —
+a large fraction of patients are therefore pre-immunised against the very vector a therapy would
+use.
+
+## How AAV gets into the cell
+
+The paper is explicit that the **mechanisms by which rAAV interacts with cellular surfaces and
+delivers transgenes into nuclei remain poorly understood**, which is worth remembering given how
+tidy the pathway looks written out.
+
+::: {.chain}
+- the vector reaches the **cell surface**
+- it binds **glycoconjugates or sialic acid**
+- then **interactions with co-receptor proteins**
+- rAAV is **internalised via endocytosis**
+- trafficking through the endosome is **pH-dependent**
+- through the **trans-Golgi**
+- through the **nuclear pore complex** into the **nucleus**
+- the **ssDNA is released**
+- it is **converted into dsDNA**
+- **transcription is initiated at the 3' ITR**
+:::
+
+Which sugar the vector binds depends on the serotype:
+
+| Serotype | Primary attachment |
+|---|---|
+| rAAV2 | HSPG, heparan sulfate proteoglycan |
+| rAAV1, rAAV4, rAAV5 | sialic acid |
+| rAAV9 | N-linked galactose |
+
+: {tbl-colwidths="[34,66]"}
+
+Making the vector genome double-stranded, so that transcription can start without waiting for
+second-strand synthesis, **halves what the vector can carry**. A better **understanding of the
+single-stranded AAV cycle is needed**.
+
+## Capsid and vector engineering
+
+**Where the natural serotypes come from.** AAV9 occurs naturally in human liver tissue; AAV7 and
+AAV8 were found in heart and lymph nodes of rhesus monkey. The tropism a serotype shows is an
+accident of where it was isolated, not a design.
+
+**Rational design** changes the capsid deliberately, by **genetic mutation** or **chemical
+modification**, including **non-canonical AAV** built with non-canonical amino acids. The theme
+is that **minor changes produce large changes**: a single **Y → F** substitution in the capsid
+surface is enough to alter behaviour, and **inserting non-viral domains modifies tissue
+affinity**.
+
+Beyond the capsid, the cassette itself is engineered:
+
+- **ITR engineering**, giving a double-stranded vector genome
+- **engineering cis-regulatory components**
+- **engineering of specific promoters** for transgene expression. One study showed a better
+  safety profile for *SMN1* treatment with specified promoters than with Zolgensma's CMV/CBA
+  promoter
+- **transgene expression regulation**, up and down
+- **post-transcriptional regulation** with riboswitches
+- **post-translational regulation**
+- **expanding rAAV packaging capacity**, the limit now being **4.7 kb**
+
+::: {.scan-note}
+Why promoters matter here: the capsid decides which cells the vector enters, but the promoter
+decides which cells actually switch the transgene on. Two layers of targeting, and the second one
+is cheap to change.
+:::
+
+## Manufacturing
+
+Making rAAV means supplying, separately, the **helper viral genes** and **Rep and Cap**, since
+the therapeutic vector carries neither.
+
+- **transfection-based rAAV**: plasmid co-transfection into HEK293 cells
+- **viral infection**: adenovirus, HSV, or baculovirus
+- **purification of AAV**
+- **stable packaging and producer cell lines are needed**
+
+**The baculovirus production system.** A baculovirus encoding the Rep and Cap genes, and carrying
+the rAAV genome, infects live **Sf9 insect cells**, which then produce the AAVs. Second-generation
+**BEVs** scale better, but bring **genetic instability**, and they cannot produce a capsid with
+VP1 to VP3 at the desired **1:1:10 ratio**.
+
+**Next-generation manufacturing platform technology** targets the weak points: inefficient plasmid
+delivery; small-molecule additives to boost rAAV production; and **enhanced Rep function**, which
+may improve production and **lower the emptiness of capsids**. The producer-cell route builds an
+**alpha cell line** — a CAP human cell line, or HEK293 cells with stable Rep — adds the **Cap gene
+and the gene of interest**, then goes through single-cell cloning, clone screening, and selection
+of the best clones.
+
+::: {.scan-note}
+Empty capsids are the thread connecting manufacturing to safety: a batch with many empty
+particles means the patient receives far more capsid protein, and therefore more immune
+stimulation, for the same therapeutic dose.
+:::
+
+## Clinical applications, by disease area
+
+### Ocular disease
+
+The eye is where AAV works best, for four reasons: the **immune privilege of the eye**, and with
+it low inflammation; **lower doses**; it is **easier to access**; and the diseases are
+**monogenic**.
+
+**LCA2**, an inherited retinal disease caused by an *RPE65* mutation, is treated by **Luxturna**,
+which delivers a functional *RPE65* gene. The phase III trial **significantly improved functional
+vision**, by about **1.8 light levels**, with **sustained performance over three to four years**.
+
+**AMD.** Anti-VEGF treatment is expensive and does not work for everyone. **GT005**, rAAV2-based,
+aims to mitigate retinal degeneration by **increasing complement factor I (CFI)**. **RGX-314**, an
+rAAV8 encoding an anti-VEGF, left patients **free of supplemental anti-VEGF** for months
+afterwards.
+
+**Retinitis pigmentosa**, from two directions:
+
+- **Loss of MERTK**, the signalling pathway controlling phagocytosis in the RPE, causes
+  photoreceptor degeneration. This is autosomal recessive and about **3% of RP cases**. In a trial
+  of **rAAV2-VMD2-hMERTK in 6 patients, 3 showed vision improvement**, though not long-term.
+- **15% of RP cases** come from an autosomal-dominant **gain-of-function rhodopsin (*RHO*)
+  mutation**. Here one vector is not enough: **two rAAV5s** are used, one to remove *RHO* through
+  CRISPR/Cas9, the other to insert a **codon-optimised *RHO* expression cassette**.
+- **Optogenetics** sidesteps the genetics entirely. A phase IIb trial injected **MCO-010**, an
+  opsin, in rAAV2, targeting **ON retinal bipolar cells** — and vision improved.
+
+### Neurological disease
+
+Two delivery philosophies, and the split matters for this project:
+
+| Approach | What it means |
+|---|---|
+| **Stereotactic, anatomically confined AAV delivery** | The vector is placed directly into one structure, bypassing the blood–brain barrier altogether |
+| **Widespread CNS transduction through i.v.** | The vector is given intravenously and has to cross the barrier by itself, which only some serotypes do |
+
+: {tbl-colwidths="[40,60]"}
+
+**AADC deficiency and Parkinson's disease** share dopamine deficiency. An rAAV expressing **AADC**
+gave clinical improvement, though with post-infusion-related dyskinesia, and **Upstaza** is EMA
+approved.
+
+**SMA**, a loss-of-function mutation in *SMN1*, is treated by **Zolgensma**, with around **3,000
+patients treated to date** — the largest clinical experience of any AAV therapy.
+
+### Metabolic disease
+
+**Tay-Sachs, Sandhoff disease (SD) and Canavan disease (CD)** are lysosomal storage diseases; in
+Tay-Sachs and Sandhoff the defect is a **loss of function in HEX**. In **2022**, **two rAAV8
+vectors**, one for the α and one for the β subunit, showed **signs of disease stabilization**.
+
+### Haematological disease
+
+Split into **cellular** and **acellular** targets. On the acellular side, **haemophilia A and B**
+are treated using the **Padua variant**, with a packaging requirement of about **7 kb** — close to
+the ceiling of what an AAV can carry.
+
+### Neuromuscular disease
+
+**DMD** is the clearest case of the packaging limit biting. The gene required has **79 exons and 8
+promoters**, and at about **11.4 kb** it **exceeds the packaging capability** of an AAV. The two
+workarounds are **mini-dystrophin**, which needs **two rAAVs**, and **micro-dystrophin**, which
+fits in **one**.
+
+### Cardiovascular disease
+
+In **heart failure**, the **CUPID** trial used rAAV1.SERCA2a and produced **no favourable clinical
+outcomes**. An rAAV9 expressing **LAMP2B** is in use for **Danon disease**.
+
+### Cancer
+
+The approach here is **delivering cytokines** rather than correcting a gene: **rAAV-IFNβ
+suppressed colorectal cancer** in a xenograft mouse model.
+
+## Immunogenicity
+
+The immune response to an AAV comes in layers, and each needs a different answer.
+
+| Layer | What happens |
+|---|---|
+| **Innate immunity** | The first response to the particle itself, including **complement activation** |
+| **Antigenic hotspots** | Specific regions of the capsid that antibodies recognise — which is what capsid engineering tries to hide |
+| **Pre-existing immunity** | Neutralizing antibodies from earlier natural exposure, which can exclude a patient before treatment starts |
+| **Adaptive immunity** | The response built after dosing, managed with **immunosuppression drugs** |
+
+: {tbl-colwidths="[28,72]"}
+
+**IgG levels can be maintained for a longer time**, which is why re-dosing is hard, and **IdeS can
+degrade IgG**, which is the enzymatic way around it.
+
+**Local versus systemic route** changes the problem: intravenous delivery provokes
+**rAAV-specific antibodies**, while **immune-privileged sites might allow for redosing**.
+
+## Challenges and limitations
+
+**Intra-CSF delivery.** Clinical trials using CSF delivery in humans for widespread CNS
+transduction still have to demonstrate the **translatability of this delivery mode** — it works in
+animals, and whether it transfers to people is not yet shown.
+
+## Adverse effects
+
+- **hepatocellular carcinoma (HCC)**
+- **genotoxicity** — in animals so far
+- **hepatotoxicity**
+- **TMA**, thrombotic microangiopathy
+- **neurotoxicity**, and **DRG toxicity**
+
+## Current gaps and potential solutions
+
+- **persistence** — are the therapeutic effects life-long?
+- **disease-specific needs**
+
+## What I take from it
+
+The line that matters most for this project is the split in the neurological section: either the
+vector is injected into the structure that needs it, or it is given intravenously and has to
+**cross the blood–brain barrier on its own**. That is the same fork as in
+[Todd 2026](todd2026.qmd), where focused ultrasound is proposed as a third option, opening the
+barrier on purpose rather than injecting past it or dosing through it.
+
+It also explains why serotype choice keeps coming back to the barrier. AAV9's attachment to
+**N-linked galactose** is the molecular reason it behaves differently from the others in the CNS,
+and whether that receptor and its tissue are the same in mouse, macaque and human is exactly the
+sort of question this project is set up to ask — the same point
+[Xu 2026](xu2026.qmd) makes about PHP.eB and LY6A.
+
+## Annotated scan
+
+::: {.scan-note}
+The printed first page and my handwritten note pages, photographed.
+:::
+
+```{=html}
+<div class="scan-gallery">
+  <figure><img src="scans/wang2024/p-01.jpg" alt="Annotated first page" loading="lazy"><figcaption>Page 1</figcaption></figure>
+  <figure><img src="scans/wang2024/p-02.jpg" alt="Handwritten notes, strategies and AAV biology" loading="lazy"><figcaption>Notes 1</figcaption></figure>
+  <figure><img src="scans/wang2024/p-03.jpg" alt="Handwritten notes, entry pathway and capsid engineering" loading="lazy"><figcaption>Notes 2</figcaption></figure>
+  <figure><img src="scans/wang2024/p-04.jpg" alt="Handwritten notes, manufacturing" loading="lazy"><figcaption>Notes 3</figcaption></figure>
+  <figure><img src="scans/wang2024/p-05.jpg" alt="Handwritten notes, ocular disease" loading="lazy"><figcaption>Notes 4</figcaption></figure>
+  <figure><img src="scans/wang2024/p-06.jpg" alt="Handwritten notes, neurological, metabolic and haematological disease" loading="lazy"><figcaption>Notes 5</figcaption></figure>
+  <figure><img src="scans/wang2024/p-07.jpg" alt="Handwritten notes, neuromuscular, cardiovascular, cancer and immunogenicity" loading="lazy"><figcaption>Notes 6</figcaption></figure>
+  <figure><img src="scans/wang2024/p-08.jpg" alt="Handwritten notes, adverse effects and gaps" loading="lazy"><figcaption>Notes 7</figcaption></figure>
+</div>
+```
+
+::: {.scan-note}
+Page reproduced from Wang et al. 2024, *Signal Transduction and Targeted Therapy* 9:78, open
+access under CC BY 4.0. Handwriting and highlighting are mine.
+[Original paper](https://doi.org/10.1038/s41392-024-01780-w).
+:::
