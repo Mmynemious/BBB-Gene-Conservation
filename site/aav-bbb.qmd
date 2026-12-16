@@ -21,6 +21,21 @@ annotated scans at the bottom of each entry.
 ::: {.paper-list}
 
 ::: {.paper-card}
+### [Berns & Muzyczka 2017](papers/berns2017.qmd)
+
+::: {.paper-meta}
+[2017]{.pm} [Review]{.pm} [Open questions]{.pm} [Immunity, persistence, toxicity]{.pm}
+:::
+
+A map of the gaps rather than the findings: after 35 years of AAV as a vector, what is still
+unknown. Whether natural wtAAV infection needs a helper virus, how the ITR triggers TLR9, and —
+the one that matters most here — why vector DNA keeps expressing for 6–12 months without being
+epigenetically silenced. The durability every delivery paper assumes has no agreed explanation.
+
+[Read the entry →](papers/berns2017.qmd)
+:::
+
+::: {.paper-card}
 ### [Wang et al. 2024](papers/wang2024.qmd)
 
 ::: {.paper-meta}

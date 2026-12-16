@@ -1,0 +1,154 @@
+---
+title: "Berns & Muzyczka 2017"
+subtitle: "AAV: An Overview of Unanswered Questions"
+---
+
+> Berns KI, Muzyczka N (2017). AAV: An Overview of Unanswered Questions.
+> *Human Gene Therapy* 28(4):308–313. <https://doi.org/10.1089/hum.2017.048>.
+> Keywords: AAV toxicity, AAV persistence, AAV immunity, AAV cell interactions.
+
+| Field | |
+|---|---|
+| **Year** | 2017 |
+| **Models** | **A review**, with no new data. An editorial overview introducing six review articles in the same issue |
+| **Brain region** | **None.** This paper is about the virus itself, not about any tissue |
+| **Measures** | **Open questions**, grouped as immunity, persistence, toxicity and virus–cell interactions |
+| **Method** | Narrative overview of what is known and, deliberately, what is not |
+| **Cross-species stats** | **None.** Human, animal and cell-culture findings are described side by side |
+
+: {tbl-colwidths="[22,78]"}
+
+The other AAV papers in this reading list explain how the vector is used. This one is the
+opposite: after 55 years of studying AAV and about 35 years of using it as a vector, the two
+authors list what is still **not known**. It is useful here as a map of the gaps, and several of
+them turn out to sit directly underneath the delivery work in
+[Todd 2026](todd2026.qmd) and [Wang 2024](wang2024.qmd).
+
+::: {.scan-note}
+Why a paper of open questions is worth reading early: it tells you which results in the other
+papers rest on assumptions rather than on measurements. When a review states that AAV expression
+lasts for years, this one is the paper that asks on what evidence, and in which species.
+:::
+
+## AAV immunity
+
+Wild-type AAV infection is common in people — **over 80% carry antibodies to AAV2** — yet after
+50 years the details of that infection are still largely unknown. The questions I noted:
+
+- **are wtAAV infections associated with helper viruses?** AAV cannot replicate on its own; it
+  needs a helper, usually an adenovirus or a herpesvirus. Many helpers are known *in cell
+  culture*, but it is not known which of them actually accompany AAV infection in people.
+- **are people infected with wtAAV without helper genes?** That is, does natural infection ever
+  happen in the absence of a co-infecting helper virus, and if so, how high a titre does it take
+  to produce an antibody response at all?
+- **antibodies for specific serotypes.** Few studies have measured antibody levels against
+  individual serotypes, and those that have were usually screening trial participants rather than
+  mapping the population.
+
+Then the mechanistic question:
+
+::: {.chain}
+- AAV's **ITR**
+- triggers **TLR9**, the sensor that recognises AAV DNA
+- which may drive an **adaptive immune response**
+:::
+
+Two more open points on the capsid and the genome ends:
+
+- the **flexibility of the ITR** — how much the inverted terminal repeat can be altered before it
+  stops working
+- which parts of the capsid are actually **antigenic**, including the **pH quartet region**
+
+::: {.scan-note}
+What the ITR is: the inverted terminal repeat, the hairpin sequence at each end of the AAV
+genome. It is the only viral sequence kept in a recombinant vector, which is why a question about
+the ITR is a question about every AAV therapy, whatever the transgene inside it.
+:::
+
+## AAV persistence
+
+What is known:
+
+| Setting | What the genome does |
+|---|---|
+| **In animals** | AAV vectors persist as **extrachromosomal elements** |
+| **Wild-type AAV** | persists as **free episomes** |
+| **In dividing cells** | rAAV persists, and in some cases **integrates into chromosome 19q13.4** |
+
+: {tbl-colwidths="[30,70]"}
+
+The integration site is not random: 19q13.4 contains a **Rep binding site identical to the one in
+the AAV ITR**, which is how the virus finds it.
+
+What is not known: there is **no data on the frequency of AAV persistence following natural
+infection**. If wild-type AAV does persist in people, it should in principle be possible to
+**rescue those AAVs in vivo** — to recover intact virus from the tissue it is sitting in.
+
+The question underneath all of it, in my notes as the blunt version:
+
+::: {.chain}
+- **why does AAV even work?**
+- the vector DNA persists for **6–12 months in vivo**
+- and apparently **without epigenetic silencing**
+- possibly because the **ITR's secondary structure**, which looks like a telomere, **inhibits
+  methylation**
+:::
+
+::: {.scan-note}
+Why silencing matters: most foreign DNA delivered into a nucleus is methylated and switched off
+within weeks. A therapy that has to last years depends on that not happening — so if the
+telomere-like ITR hairpin is what protects the vector from methylation, then the explanation for
+AAV's durability is a structural accident, not something anyone designed.
+:::
+
+## AAV toxicity
+
+AAV is usually described as non-pathogenic, but two observations complicate that:
+
+- the **ITR and the rep gene** can trigger **apoptosis in tumour cell lines**
+- using **rAAV to transduce embryonic stem cells** is **toxic**
+
+::: {.scan-note}
+Both effects are in dividing cells, which is the setting in which AAV is least used clinically —
+neurons do not divide. It is still worth noting, because it says the vector is not inert: it has
+effects on the cell that are nothing to do with the transgene it carries.
+:::
+
+## Missing actors in virus–cell interactions
+
+The closing point of the paper, and of my notes: the **host factors that AAV depends on are not
+fully identified**. Entry, trafficking, uncoating and second-strand synthesis all involve cell
+proteins, and the list is incomplete — which is why vector performance still varies between cell
+types in ways that cannot be predicted from the capsid alone.
+
+## What I take from it
+
+For this project, the persistence section is the one that matters. The reason a single
+intravenous dose of an AAV can be discussed as a one-off treatment at all is that the genome
+stays active for months to years without being silenced, and this paper says plainly that **we do
+not know why**. Every durability figure quoted in [Wang 2024](wang2024.qmd), and the whole
+argument for crossing the barrier once rather than repeatedly in [Todd 2026](todd2026.qmd), rests
+on that unexplained behaviour.
+
+The immunity questions matter for the same reason from the other side: pre-existing antibodies
+decide who can be dosed, and this paper points out that we do not even have good population-level
+numbers per serotype.
+
+## Annotated scan
+
+::: {.scan-note}
+The printed first page and my handwritten note page, photographed.
+:::
+
+```{=html}
+<div class="scan-gallery">
+  <figure><img src="scans/berns2017/p-01.jpg" alt="Annotated first page" loading="lazy"><figcaption>Page 1</figcaption></figure>
+  <figure><img src="scans/berns2017/p-02.jpg" alt="Handwritten notes: immunity, persistence and toxicity" loading="lazy"><figcaption>Notes</figcaption></figure>
+</div>
+```
+
+::: {.scan-note}
+Page reproduced from Berns & Muzyczka 2017, *Human Gene Therapy* 28(4):308, for personal study.
+Handwriting and highlighting are mine.
+[Original paper](https://doi.org/10.1089/hum.2017.048).
+:::
